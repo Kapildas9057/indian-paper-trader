@@ -90,3 +90,15 @@
 2026-11-27 11:46:56,575 [INFO] Saved prediction #48 for SBIN-EQ: base=₹1123.90 -> pred=₹1125.60 (+0.151%, UP, conf=64.5%, model=GradientBoostedStumps(n=25, lr=0.07))
 2026-11-27 11:46:56,585 [INFO] Evaluated 30 saved predictions against market prices.
 2026-11-27 11:46:56,636 [INFO] Completed 4-Phase COOK cycle + ML Prediction save; wrote logs/latest_report.md & public/live_data.json
+2026-11-30 12:57:45,532 [INFO] Starting 4-Phase COOK cycle | {"market_open": false}
+2026-11-30 12:57:46,669 [INFO] Paper order result for TCS-EQ | {"status": "FILLED", "position_id": 4, "symbol": "TCS-EQ", "token": "11536", "exchange": "NSE", "side": "BUY", "quantity": 4, "raw_ltp": 2600.2, "fill_price": 2601.5, "slippage_pct": 0.05, "brokerage_inr": 20.0, "stop_loss": 2569.0, "take_profit": 2665.2, "projected_gross_profit_inr": 254.8, "remaining_virtual_cash": 89178.19, "opened_at": "2026-11-30T18:27:46+05:30"}
+2026-11-30 12:57:46,673 [INFO] Paper order result for INFY-EQ | {"status": "FILLED", "position_id": 5, "symbol": "INFY-EQ", "token": "1594", "exchange": "NSE", "side": "BUY", "quantity": 9, "raw_ltp": 1184.4, "fill_price": 1184.99, "slippage_pct": 0.05, "brokerage_inr": 20.0, "stop_loss": 1170.19, "take_profit": 1214.01, "projected_gross_profit_inr": 261.18, "remaining_virtual_cash": 78493.28, "opened_at": "2026-11-30T18:27:46+05:30"}
+2026-11-30 12:57:47,498 [INFO] Starting chronological ML training & next-session prediction across 6 scrips.
+2026-11-30 12:57:48,119 [INFO] Saved prediction #49 for RELIANCE-EQ: base=₹1383.40 -> pred=₹1381.01 (-0.173%, DOWN, conf=65.6%, model=GradientBoostedStumps(n=40, lr=0.07))
+2026-11-30 12:57:48,641 [INFO] Saved prediction #50 for TCS-EQ: base=₹2600.20 -> pred=₹2599.06 (-0.044%, NEUTRAL, conf=65.8%, model=GradientBoostedStumps(n=15, lr=0.07))
+2026-11-30 12:57:49,170 [INFO] Saved prediction #51 for HDFCBANK-EQ: base=₹874.30 -> pred=₹875.50 (+0.137%, NEUTRAL, conf=63.7%, model=GradientBoostedStumps(n=25, lr=0.07))
+2026-11-30 12:57:49,706 [INFO] Saved prediction #52 for INFY-EQ: base=₹1184.40 -> pred=₹1184.10 (-0.025%, NEUTRAL, conf=65.7%, model=RidgeRegression(alpha=40.0))
+2026-11-30 12:57:50,191 [INFO] Saved prediction #53 for ICICIBANK-EQ: base=₹1685.10 -> pred=₹1689.19 (+0.243%, UP, conf=65.5%, model=GradientBoostedStumps(n=15, lr=0.07))
+2026-11-30 12:57:50,811 [INFO] Saved prediction #54 for SBIN-EQ: base=₹1164.50 -> pred=₹1167.14 (+0.227%, UP, conf=61.1%, model=GradientBoostedStumps(n=40, lr=0.07))
+2026-11-30 12:57:50,820 [INFO] Evaluated 30 saved predictions against market prices.
+2026-11-30 12:57:50,871 [INFO] Completed 4-Phase COOK cycle + ML Prediction save; wrote logs/latest_report.md & public/live_data.json
