@@ -1,281 +1,496 @@
 {
-  "generated_at_ist": "2026-12-04T09:25:00+05:30",
+  "generated_at_ist": "2026-12-04T19:21:32+05:30",
   "data_feed": "NSE Real-Time Market Feed (Angel One SmartAPI / Yahoo Finance .NS)",
   "portfolio": {
     "initial_capital_inr": 100000.0,
-    "virtual_cash_inr": 98737.28,
-    "invested_inr": 0.0,
-    "current_returns_value_inr": 0.0,
-    "total_equity_inr": 98737.28,
-    "profit_or_loss_inr": -1262.72,
-    "unrealized_pnl_inr": 0.0,
+    "virtual_cash_inr": 78361.06,
+    "invested_inr": 20336.22,
+    "current_returns_value_inr": 20326.1,
+    "total_equity_inr": 98687.16,
+    "profit_or_loss_inr": -1272.84,
+    "unrealized_pnl_inr": -10.12,
     "realized_pnl_inr": -1262.72,
-    "net_pnl_after_brokerage_inr": -1502.72,
-    "returns_pct": 0.0,
-    "brokerage_paid_inr": 240.0,
+    "net_pnl_after_brokerage_inr": -1552.84,
+    "returns_pct": -0.05,
+    "brokerage_paid_inr": 280.0,
     "slippage_pct_per_leg": 0.05,
-    "expected_target_value_inr": 0.0,
-    "expected_growth_inr": 0.0,
-    "expected_growth_pct": 0.0,
-    "ml_next_session_expected_value_inr": 0.0,
-    "ml_next_session_growth_inr": 0.0,
-    "ml_next_session_growth_pct": 0.0,
-    "open_positions_count": 0,
+    "expected_target_value_inr": 20834.23,
+    "expected_growth_inr": 498.01,
+    "expected_growth_pct": 2.45,
+    "ml_next_session_expected_value_inr": 20343.14,
+    "ml_next_session_growth_inr": 17.04,
+    "ml_next_session_growth_pct": 0.08,
+    "open_positions_count": 2,
     "closed_trades_count": 6
   },
-  "invested_stocks": [],
+  "invested_stocks": [
+    {
+      "id": 7,
+      "symbol": "TCS-EQ",
+      "short_name": "TCS",
+      "yf_ticker": "TCS.NS",
+      "token": "11536",
+      "side": "BUY",
+      "quantity": 4,
+      "entry_price": 2547.27,
+      "current_ltp": 2546.0,
+      "invested_inr": 10189.08,
+      "current_value_inr": 10184.0,
+      "pnl_inr": -5.08,
+      "pnl_pct": -0.05,
+      "stop_loss": 2515.45,
+      "take_profit": 2609.65,
+      "target_value_inr": 10438.6,
+      "target_upside_inr": 249.52,
+      "target_upside_pct": 2.45,
+      "ml_predicted_close": 2549.72,
+      "ml_predicted_return_pct": 0.146,
+      "ml_direction": "NEUTRAL",
+      "ml_confidence_pct": 69.8,
+      "ml_next_session_change_inr": 14.88,
+      "indicators": {
+        "RSI_14": 47.42,
+        "EMA_9": 2550.27,
+        "EMA_21": 2548.51,
+        "VWAP": 2544.16,
+        "ATR_14": 4.3
+      },
+      "opened_at": "2026-12-04T19:21:27+05:30",
+      "sparkline": [
+        {
+          "time": "04 Dec 13:55",
+          "close": 2548.8
+        },
+        {
+          "time": "04 Dec 14:00",
+          "close": 2547.1
+        },
+        {
+          "time": "04 Dec 14:05",
+          "close": 2546.1
+        },
+        {
+          "time": "04 Dec 14:10",
+          "close": 2547.5
+        },
+        {
+          "time": "04 Dec 14:15",
+          "close": 2549.0
+        },
+        {
+          "time": "04 Dec 14:20",
+          "close": 2545.0
+        },
+        {
+          "time": "04 Dec 14:25",
+          "close": 2547.0
+        },
+        {
+          "time": "04 Dec 14:30",
+          "close": 2547.5
+        },
+        {
+          "time": "04 Dec 14:35",
+          "close": 2548.3
+        },
+        {
+          "time": "04 Dec 14:40",
+          "close": 2548.6
+        },
+        {
+          "time": "04 Dec 14:45",
+          "close": 2548.9
+        },
+        {
+          "time": "04 Dec 14:50",
+          "close": 2551.5
+        },
+        {
+          "time": "04 Dec 14:55",
+          "close": 2553.1
+        },
+        {
+          "time": "04 Dec 15:00",
+          "close": 2549.9
+        },
+        {
+          "time": "04 Dec 15:05",
+          "close": 2550.5
+        },
+        {
+          "time": "04 Dec 15:10",
+          "close": 2555.0
+        },
+        {
+          "time": "04 Dec 15:15",
+          "close": 2553.8
+        },
+        {
+          "time": "04 Dec 15:25",
+          "close": 2546.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "symbol": "SBIN-EQ",
+      "short_name": "SBIN",
+      "yf_ticker": "SBIN.NS",
+      "token": "3045",
+      "side": "BUY",
+      "quantity": 9,
+      "entry_price": 1127.46,
+      "current_ltp": 1126.9,
+      "invested_inr": 10147.14,
+      "current_value_inr": 10142.1,
+      "pnl_inr": -5.04,
+      "pnl_pct": -0.05,
+      "stop_loss": 1113.38,
+      "take_profit": 1155.07,
+      "target_value_inr": 10395.63,
+      "target_upside_inr": 248.49,
+      "target_upside_pct": 2.45,
+      "ml_predicted_close": 1127.14,
+      "ml_predicted_return_pct": 0.021,
+      "ml_direction": "NEUTRAL",
+      "ml_confidence_pct": 59.6,
+      "ml_next_session_change_inr": 2.16,
+      "indicators": {
+        "RSI_14": 48.29,
+        "EMA_9": 1128.27,
+        "EMA_21": 1127.6,
+        "VWAP": 1124.61,
+        "ATR_14": 2.01
+      },
+      "opened_at": "2026-12-04T19:21:27+05:30",
+      "sparkline": [
+        {
+          "time": "04 Dec 13:50",
+          "close": 1127.1
+        },
+        {
+          "time": "04 Dec 13:55",
+          "close": 1127.5
+        },
+        {
+          "time": "04 Dec 14:00",
+          "close": 1127.8
+        },
+        {
+          "time": "04 Dec 14:05",
+          "close": 1128.5
+        },
+        {
+          "time": "04 Dec 14:10",
+          "close": 1126.6
+        },
+        {
+          "time": "04 Dec 14:15",
+          "close": 1126.1
+        },
+        {
+          "time": "04 Dec 14:20",
+          "close": 1124.0
+        },
+        {
+          "time": "04 Dec 14:25",
+          "close": 1124.1
+        },
+        {
+          "time": "04 Dec 14:30",
+          "close": 1125.1
+        },
+        {
+          "time": "04 Dec 14:35",
+          "close": 1126.6
+        },
+        {
+          "time": "04 Dec 14:40",
+          "close": 1126.5
+        },
+        {
+          "time": "04 Dec 14:45",
+          "close": 1127.0
+        },
+        {
+          "time": "04 Dec 14:50",
+          "close": 1129.0
+        },
+        {
+          "time": "04 Dec 14:55",
+          "close": 1129.2
+        },
+        {
+          "time": "04 Dec 15:00",
+          "close": 1128.8
+        },
+        {
+          "time": "04 Dec 15:05",
+          "close": 1131.0
+        },
+        {
+          "time": "04 Dec 15:10",
+          "close": 1130.0
+        },
+        {
+          "time": "04 Dec 15:25",
+          "close": 1126.9
+        }
+      ]
+    }
+  ],
   "performance_curve": [
     {
-      "time": "03 Dec 12:35",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 12:25",
+      "holdings_value": 20306.6,
+      "total_equity": 98667.66,
+      "invested": 20336.22,
+      "pnl_inr": -29.62
     },
     {
-      "time": "03 Dec 12:40",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 12:30",
+      "holdings_value": 20326.7,
+      "total_equity": 98687.76,
+      "invested": 20336.22,
+      "pnl_inr": -9.52
     },
     {
-      "time": "03 Dec 12:45",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 12:35",
+      "holdings_value": 20334.0,
+      "total_equity": 98695.06,
+      "invested": 20336.22,
+      "pnl_inr": -2.22
     },
     {
-      "time": "03 Dec 12:50",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 12:40",
+      "holdings_value": 20339.9,
+      "total_equity": 98700.96,
+      "invested": 20336.22,
+      "pnl_inr": 3.68
     },
     {
-      "time": "03 Dec 12:55",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 12:45",
+      "holdings_value": 20309.7,
+      "total_equity": 98670.76,
+      "invested": 20336.22,
+      "pnl_inr": -26.52
     },
     {
-      "time": "03 Dec 13:00",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 12:50",
+      "holdings_value": 20295.2,
+      "total_equity": 98656.26,
+      "invested": 20336.22,
+      "pnl_inr": -41.02
     },
     {
-      "time": "03 Dec 13:05",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 12:55",
+      "holdings_value": 20288.0,
+      "total_equity": 98649.06,
+      "invested": 20336.22,
+      "pnl_inr": -48.22
     },
     {
-      "time": "03 Dec 13:10",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:00",
+      "holdings_value": 20278.5,
+      "total_equity": 98639.56,
+      "invested": 20336.22,
+      "pnl_inr": -57.72
     },
     {
-      "time": "03 Dec 13:15",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:05",
+      "holdings_value": 20275.2,
+      "total_equity": 98636.26,
+      "invested": 20336.22,
+      "pnl_inr": -61.02
     },
     {
-      "time": "03 Dec 13:20",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:10",
+      "holdings_value": 20296.1,
+      "total_equity": 98657.16,
+      "invested": 20336.22,
+      "pnl_inr": -40.12
     },
     {
-      "time": "03 Dec 13:25",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:15",
+      "holdings_value": 20304.1,
+      "total_equity": 98665.16,
+      "invested": 20336.22,
+      "pnl_inr": -32.12
     },
     {
-      "time": "03 Dec 13:30",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:20",
+      "holdings_value": 20302.2,
+      "total_equity": 98663.26,
+      "invested": 20336.22,
+      "pnl_inr": -34.02
     },
     {
-      "time": "03 Dec 13:35",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:25",
+      "holdings_value": 20306.1,
+      "total_equity": 98667.16,
+      "invested": 20336.22,
+      "pnl_inr": -30.12
     },
     {
-      "time": "03 Dec 13:40",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:30",
+      "holdings_value": 20331.5,
+      "total_equity": 98692.56,
+      "invested": 20336.22,
+      "pnl_inr": -4.72
     },
     {
-      "time": "03 Dec 13:45",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:35",
+      "holdings_value": 20321.2,
+      "total_equity": 98682.26,
+      "invested": 20336.22,
+      "pnl_inr": -15.02
     },
     {
-      "time": "03 Dec 13:50",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:40",
+      "holdings_value": 20324.2,
+      "total_equity": 98685.26,
+      "invested": 20336.22,
+      "pnl_inr": -12.02
     },
     {
-      "time": "03 Dec 13:55",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:45",
+      "holdings_value": 20320.8,
+      "total_equity": 98681.86,
+      "invested": 20336.22,
+      "pnl_inr": -15.42
     },
     {
-      "time": "03 Dec 14:00",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:50",
+      "holdings_value": 20315.9,
+      "total_equity": 98676.96,
+      "invested": 20336.22,
+      "pnl_inr": -20.32
     },
     {
-      "time": "03 Dec 14:05",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 13:55",
+      "holdings_value": 20339.1,
+      "total_equity": 98700.16,
+      "invested": 20336.22,
+      "pnl_inr": 2.88
     },
     {
-      "time": "03 Dec 14:10",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:00",
+      "holdings_value": 20335.9,
+      "total_equity": 98696.96,
+      "invested": 20336.22,
+      "pnl_inr": -0.32
     },
     {
-      "time": "03 Dec 14:15",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:05",
+      "holdings_value": 20334.6,
+      "total_equity": 98695.66,
+      "invested": 20336.22,
+      "pnl_inr": -1.62
     },
     {
-      "time": "03 Dec 14:20",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:10",
+      "holdings_value": 20346.5,
+      "total_equity": 98707.56,
+      "invested": 20336.22,
+      "pnl_inr": 10.28
     },
     {
-      "time": "03 Dec 14:25",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:15",
+      "holdings_value": 20335.4,
+      "total_equity": 98696.46,
+      "invested": 20336.22,
+      "pnl_inr": -0.82
     },
     {
-      "time": "03 Dec 14:30",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:20",
+      "holdings_value": 20314.9,
+      "total_equity": 98675.96,
+      "invested": 20336.22,
+      "pnl_inr": -21.32
     },
     {
-      "time": "03 Dec 14:35",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:25",
+      "holdings_value": 20304.0,
+      "total_equity": 98665.06,
+      "invested": 20336.22,
+      "pnl_inr": -32.22
     },
     {
-      "time": "03 Dec 14:40",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:30",
+      "holdings_value": 20306.9,
+      "total_equity": 98667.96,
+      "invested": 20336.22,
+      "pnl_inr": -29.32
     },
     {
-      "time": "03 Dec 14:45",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:35",
+      "holdings_value": 20319.1,
+      "total_equity": 98680.16,
+      "invested": 20336.22,
+      "pnl_inr": -17.12
     },
     {
-      "time": "03 Dec 14:50",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:40",
+      "holdings_value": 20333.8,
+      "total_equity": 98694.86,
+      "invested": 20336.22,
+      "pnl_inr": -2.42
     },
     {
-      "time": "03 Dec 14:55",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:45",
+      "holdings_value": 20334.1,
+      "total_equity": 98695.16,
+      "invested": 20336.22,
+      "pnl_inr": -2.12
     },
     {
-      "time": "03 Dec 15:00",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:50",
+      "holdings_value": 20349.0,
+      "total_equity": 98710.06,
+      "invested": 20336.22,
+      "pnl_inr": 12.78
     },
     {
-      "time": "03 Dec 15:05",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 14:55",
+      "holdings_value": 20373.4,
+      "total_equity": 98734.46,
+      "invested": 20336.22,
+      "pnl_inr": 37.18
     },
     {
-      "time": "03 Dec 15:10",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 15:00",
+      "holdings_value": 20362.4,
+      "total_equity": 98723.46,
+      "invested": 20336.22,
+      "pnl_inr": 26.18
     },
     {
-      "time": "03 Dec 15:15",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 15:05",
+      "holdings_value": 20361.2,
+      "total_equity": 98722.26,
+      "invested": 20336.22,
+      "pnl_inr": 24.98
     },
     {
-      "time": "03 Dec 15:25",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 15:10",
+      "holdings_value": 20399.0,
+      "total_equity": 98760.06,
+      "invested": 20336.22,
+      "pnl_inr": 62.78
     },
     {
-      "time": "04 Dec 09:15",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 15:15",
+      "holdings_value": 20385.2,
+      "total_equity": 98746.26,
+      "invested": 20336.22,
+      "pnl_inr": 48.98
     },
     {
-      "time": "04 Dec 09:20",
-      "holdings_value": 0.0,
-      "total_equity": 98737.28,
-      "invested": 0.0,
-      "pnl_inr": 0.0
+      "time": "04 Dec 15:25",
+      "holdings_value": 20326.1,
+      "total_equity": 98687.16,
+      "invested": 20336.22,
+      "pnl_inr": -10.12
     }
   ],
   "watchlist": [
@@ -284,43 +499,43 @@
       "short_name": "RELIANCE",
       "yf_ticker": "RELIANCE.NS",
       "token": "2885",
-      "ltp": 1331.2,
-      "timestamp": "2026-12-04T09:20:00+05:30",
+      "ltp": 1341.6,
+      "timestamp": "2026-12-04T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 41.28,
-        "EMA_9": 1333.64,
-        "EMA_21": 1335.16,
-        "VWAP": 1329.09,
-        "ATR_14": 3.05
+        "RSI_14": 68.62,
+        "EMA_9": 1337.65,
+        "EMA_21": 1337.11,
+        "VWAP": 1336.01,
+        "ATR_14": 2.09
       },
       "signal": "HOLD",
       "setup_type": "NONE",
-      "ml_predicted_close": 1326.69,
-      "ml_predicted_return_pct": -0.339,
-      "ml_direction": "DOWN",
-      "ml_confidence_pct": 66.1,
+      "ml_predicted_close": 1339.84,
+      "ml_predicted_return_pct": -0.131,
+      "ml_direction": "NEUTRAL",
+      "ml_confidence_pct": 64.9,
       "ml_target_session": "2026-12-07",
       "ml_model": "GradientBoostedStumps(n=40, lr=0.07)",
-      "test_dir_acc_pct": 42.86
+      "test_dir_acc_pct": 44.9
     },
     {
       "symbol": "TCS-EQ",
       "short_name": "TCS",
       "yf_ticker": "TCS.NS",
       "token": "11536",
-      "ltp": 2544.6,
-      "timestamp": "2026-12-04T09:20:00+05:30",
+      "ltp": 2546.0,
+      "timestamp": "2026-12-04T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 77.97,
-        "EMA_9": 2517.88,
-        "EMA_21": 2510.3,
-        "VWAP": 2544.64,
-        "ATR_14": 6.94
+        "RSI_14": 47.42,
+        "EMA_9": 2550.27,
+        "EMA_21": 2548.51,
+        "VWAP": 2544.16,
+        "ATR_14": 4.3
       },
-      "signal": "HOLD",
-      "setup_type": "NONE",
-      "ml_predicted_close": 2548.29,
-      "ml_predicted_return_pct": 0.145,
+      "signal": "BUY",
+      "setup_type": "MOMENTUM_BUY",
+      "ml_predicted_close": 2549.72,
+      "ml_predicted_return_pct": 0.146,
       "ml_direction": "NEUTRAL",
       "ml_confidence_pct": 69.8,
       "ml_target_session": "2026-12-07",
@@ -332,45 +547,45 @@
       "short_name": "HDFCBANK",
       "yf_ticker": "HDFCBANK.NS",
       "token": "1333",
-      "ltp": 851.25,
-      "timestamp": "2026-12-04T09:20:00+05:30",
+      "ltp": 862.1,
+      "timestamp": "2026-12-04T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 32.52,
-        "EMA_9": 857.48,
-        "EMA_21": 859.48,
-        "VWAP": 850.35,
-        "ATR_14": 2.52
+        "RSI_14": 32.08,
+        "EMA_9": 865.3,
+        "EMA_21": 865.94,
+        "VWAP": 863.06,
+        "ATR_14": 1.57
       },
       "signal": "HOLD",
       "setup_type": "NONE",
-      "ml_predicted_close": 851.27,
-      "ml_predicted_return_pct": 0.002,
+      "ml_predicted_close": 863.12,
+      "ml_predicted_return_pct": 0.118,
       "ml_direction": "NEUTRAL",
-      "ml_confidence_pct": 64.4,
+      "ml_confidence_pct": 64.7,
       "ml_target_session": "2026-12-07",
       "ml_model": "GradientBoostedStumps(n=15, lr=0.07)",
-      "test_dir_acc_pct": 46.94
+      "test_dir_acc_pct": 44.9
     },
     {
       "symbol": "INFY-EQ",
       "short_name": "INFY",
       "yf_ticker": "INFY.NS",
       "token": "1594",
-      "ltp": 1173.9,
-      "timestamp": "2026-12-04T09:20:00+05:30",
+      "ltp": 1171.3,
+      "timestamp": "2026-12-04T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 75.47,
-        "EMA_9": 1160.7,
-        "EMA_21": 1156.2,
-        "VWAP": 1174.34,
-        "ATR_14": 3.66
+        "RSI_14": 72.58,
+        "EMA_9": 1167.72,
+        "EMA_21": 1165.93,
+        "VWAP": 1167.35,
+        "ATR_14": 2.09
       },
       "signal": "HOLD",
       "setup_type": "NONE",
-      "ml_predicted_close": 1170.74,
-      "ml_predicted_return_pct": -0.269,
-      "ml_direction": "DOWN",
-      "ml_confidence_pct": 69.1,
+      "ml_predicted_close": 1169.93,
+      "ml_predicted_return_pct": -0.117,
+      "ml_direction": "NEUTRAL",
+      "ml_confidence_pct": 68.1,
       "ml_target_session": "2026-12-07",
       "ml_model": "RidgeRegression(alpha=40.0)",
       "test_dir_acc_pct": 55.1
@@ -380,48 +595,48 @@
       "short_name": "ICICIBANK",
       "yf_ticker": "ICICIBANK.NS",
       "token": "4963",
-      "ltp": 1636.1,
-      "timestamp": "2026-12-04T09:20:00+05:30",
+      "ltp": 1663.0,
+      "timestamp": "2026-12-04T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 38.41,
-        "EMA_9": 1637.23,
-        "EMA_21": 1638.67,
-        "VWAP": 1637.42,
-        "ATR_14": 3.26
+        "RSI_14": 60.12,
+        "EMA_9": 1661.21,
+        "EMA_21": 1660.68,
+        "VWAP": 1656.16,
+        "ATR_14": 2.03
       },
       "signal": "HOLD",
       "setup_type": "NONE",
-      "ml_predicted_close": 1639.72,
-      "ml_predicted_return_pct": 0.221,
+      "ml_predicted_close": 1667.09,
+      "ml_predicted_return_pct": 0.246,
       "ml_direction": "UP",
-      "ml_confidence_pct": 66.4,
+      "ml_confidence_pct": 67.3,
       "ml_target_session": "2026-12-07",
       "ml_model": "GradientBoostedStumps(n=40, lr=0.07)",
-      "test_dir_acc_pct": 46.94
+      "test_dir_acc_pct": 48.98
     },
     {
       "symbol": "SBIN-EQ",
       "short_name": "SBIN",
       "yf_ticker": "SBIN.NS",
       "token": "3045",
-      "ltp": 1114.6,
-      "timestamp": "2026-12-04T09:20:00+05:30",
+      "ltp": 1126.9,
+      "timestamp": "2026-12-04T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 44.62,
-        "EMA_9": 1114.88,
-        "EMA_21": 1115.99,
-        "VWAP": 1113.04,
-        "ATR_14": 2.33
+        "RSI_14": 48.29,
+        "EMA_9": 1128.27,
+        "EMA_21": 1127.6,
+        "VWAP": 1124.61,
+        "ATR_14": 2.01
       },
-      "signal": "HOLD",
-      "setup_type": "NONE",
-      "ml_predicted_close": 1115.89,
-      "ml_predicted_return_pct": 0.116,
+      "signal": "BUY",
+      "setup_type": "MOMENTUM_BUY",
+      "ml_predicted_close": 1127.14,
+      "ml_predicted_return_pct": 0.021,
       "ml_direction": "NEUTRAL",
-      "ml_confidence_pct": 61.2,
+      "ml_confidence_pct": 59.6,
       "ml_target_session": "2026-12-07",
       "ml_model": "GradientBoostedStumps(n=15, lr=0.07)",
-      "test_dir_acc_pct": 34.69
+      "test_dir_acc_pct": 32.65
     }
   ],
   "strategy_config": {
@@ -432,6 +647,6 @@
     "stop_loss_pct": 1.2,
     "take_profit_pct": 2.5,
     "risk_per_trade_pct": 11.0,
-    "updated_at": "2026-12-04T09:24:55+05:30"
+    "updated_at": "2026-12-04T19:21:28+05:30"
   }
 }
