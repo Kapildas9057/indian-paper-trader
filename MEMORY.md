@@ -111,3 +111,8 @@
 - **Lesson:** Selectivity tightening triggered (win_rate=31.71%, agg_net_pnl=₹-730.04, max_dd=0.61%, stop_loss_hit=False). Tuned RSI buy floor to 25, RSI momentum cap to 60, and maintained 11.0% risk sizing so winning moves overcome ₹40.00 flat brokerage.
 - **Trailing Ledger:** 8 closed trades reviewed (Win Rate: 37.5%)
 - **Parameter Diff:** no threshold changes
+
+### [2026-12-16T19:28:33+05:30] Quantitative Post-Mortem
+- **Lesson:** Selectivity tightening triggered (win_rate=28.89%, agg_net_pnl=₹-1332.51, max_dd=0.78%, stop_loss_hit=True). Tuned RSI buy floor to 25, RSI momentum cap to 60, and maintained 11.0% risk sizing so winning moves overcome ₹40.00 flat brokerage.
+- **Trailing Ledger:** 9 closed trades reviewed (Win Rate: 33.33%)
+- **Parameter Diff:** no threshold changes
