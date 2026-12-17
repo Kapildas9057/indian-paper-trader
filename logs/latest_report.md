@@ -1,6 +1,6 @@
 # IndianPaperTrader — Autonomous Cycle & ML Prediction Dashboard
-- **Run Timestamp (IST):** `2026-12-16T19:28:31+05:30`
-- **NSE Live Market Hours:** `CLOSED (Off-Hours Fallback & 15-Day Replay Active)`
+- **Run Timestamp (IST):** `2026-12-17T14:47:31+05:30`
+- **NSE Live Market Hours:** `OPEN`
 
 ## 1. Portfolio Ledger
 - **Virtual Cash:** `₹98,851.16`
@@ -14,12 +14,12 @@
 ## 2. Watchlist Technical Matrix
 | Symbol | Token | LTP (₹) | RSI_14 | EMA_9 | EMA_21 | VWAP (₹) | ATR_14 | Signal / Setup | Source |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| RELIANCE-EQ | 2885 | 1239.70 | 21.36 | 1243.01 | 1245.49 | 1252.35 | 1.66 | HOLD (NONE) | yfinance:RELIANCE.NS |
-| TCS-EQ | 11536 | 2567.30 | 41.34 | 2569.36 | 2570.56 | 2585.18 | 4.25 | HOLD (NONE) | yfinance:TCS.NS |
-| HDFCBANK-EQ | 1333 | 877.00 | 64.44 | 876.42 | 875.12 | 873.78 | 1.48 | HOLD (NONE) | yfinance:HDFCBANK.NS |
-| INFY-EQ | 1594 | 1123.00 | 53.86 | 1122.70 | 1122.19 | 1125.67 | 1.62 | HOLD (NONE) | yfinance:INFY.NS |
-| ICICIBANK-EQ | 4963 | 1635.00 | 27.27 | 1637.88 | 1639.94 | 1643.35 | 2.09 | HOLD (NONE) | yfinance:ICICIBANK.NS |
-| SBIN-EQ | 3045 | 1075.80 | 37.90 | 1077.05 | 1078.83 | 1087.68 | 2.08 | HOLD (NONE) | yfinance:SBIN.NS |
+| RELIANCE-EQ | 2885 | 1238.00 | 47.99 | 1238.79 | 1238.80 | 1237.08 | 2.33 | HOLD (NONE) | yfinance:RELIANCE.NS |
+| TCS-EQ | 11536 | 2493.40 | 27.10 | 2496.32 | 2505.41 | 2526.16 | 5.14 | HOLD (NONE) | yfinance:TCS.NS |
+| HDFCBANK-EQ | 1333 | 875.80 | 58.84 | 875.11 | 874.41 | 872.09 | 1.35 | HOLD (NONE) | yfinance:HDFCBANK.NS |
+| INFY-EQ | 1594 | 1101.30 | 34.24 | 1101.43 | 1103.58 | 1108.94 | 1.69 | HOLD (NONE) | yfinance:INFY.NS |
+| ICICIBANK-EQ | 4963 | 1656.00 | 59.14 | 1655.12 | 1654.02 | 1650.60 | 2.21 | HOLD (NONE) | yfinance:ICICIBANK.NS |
+| SBIN-EQ | 3045 | 1086.30 | 40.70 | 1087.91 | 1088.49 | 1086.04 | 1.73 | HOLD (NONE) | yfinance:SBIN.NS |
 
 ## 3. Paper Order Execution & 15-Day Intraday Replay Metrics
 - **Paper Orders Placed:** None (zero qualifying setups or already open).
@@ -27,28 +27,28 @@
 ### 15-Day Intraday Replay Benchmark
 | Symbol | Days | Bars | Trades | Win Rate % | Gross P&L (₹) | Brokerage (₹) | Net P&L (₹) | Max Drawdown % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| RELIANCE-EQ | 15 | 1116 | 9 | 11.11% | -193.42 | 360.00 | -553.42 | 0.78% |
-| TCS-EQ | 15 | 1116 | 11 | 27.27% | 162.60 | 440.00 | -277.40 | 0.44% |
-| HDFCBANK-EQ | 15 | 1116 | 12 | 33.33% | 402.72 | 480.00 | -77.28 | 0.41% |
-| INFY-EQ | 15 | 1116 | 13 | 38.46% | 95.59 | 520.00 | -424.41 | 0.67% |
+| RELIANCE-EQ | 15 | 1109 | 9 | 0.00% | -409.90 | 360.00 | -769.90 | 0.77% |
+| TCS-EQ | 15 | 1109 | 12 | 25.00% | 30.76 | 480.00 | -449.24 | 0.61% |
+| HDFCBANK-EQ | 15 | 1109 | 12 | 41.67% | 587.28 | 480.00 | 107.28 | 0.23% |
+| INFY-EQ | 15 | 1109 | 14 | 35.71% | 47.89 | 560.00 | -512.11 | 0.76% |
 
 ## 4. Self-Improvement Reflection & `strategy_config.json` Diff
 - **Trailing Trades Reviewed:** `9`
-- **Updated At:** `2026-12-16T19:28:33+05:30`
+- **Updated At:** `2026-12-17T14:47:34+05:30`
 | Parameter | Previous | Updated |
 |---|---:|---:|
 | *(no parameter changes)* | - | - |
 
-## 5. Today's ML Predictions for Next Session (`2026-12-17`)
-- **Saved Snapshot:** `/home/runner/work/indian-paper-trader/indian-paper-trader/predictions/predictions_2026-12-16.json`
-- **Average Out-of-Sample Test Directional Accuracy:** `45.92%`
-- **Average Out-of-Sample Test MAE:** `1.4819%`
+## 5. Today's ML Predictions for Next Session (`2026-12-18`)
+- **Saved Snapshot:** `/home/runner/work/indian-paper-trader/indian-paper-trader/predictions/predictions_2026-12-17.json`
+- **Average Out-of-Sample Test Directional Accuracy:** `44.56%`
+- **Average Out-of-Sample Test MAE:** `1.4793%`
 
 | Symbol | Today Close (₹) | Predicted Next Close (₹) | Pred Return % | Direction | Conf % | Action | Target (₹) | Stop-Loss (₹) | Winning Model | Test MAE % (95% CI) | Test Dir Acc % |
 |---|---:|---:|---:|---|---:|---|---:|---:|---|---:|---:|
-| RELIANCE-EQ | 1239.70 | 1241.05 | +0.109% | **NEUTRAL** | 67.5% | `WAIT_FOR_VWAP_BREAKOUT` | 1290.80 | 1205.63 | `RidgeRegression(alpha=40.0)` | 1.340% [0.920, 1.894] | 53.06% |
-| TCS-EQ | 2567.30 | 2562.70 | -0.179% | **DOWN** | 67.1% | `AVOID_LONG_OR_SHORT_INTRADAY` | 2418.00 | 2679.28 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.670% [1.275, 2.167] | 51.02% |
-| HDFCBANK-EQ | 877.00 | 878.03 | +0.118% | **NEUTRAL** | 64.1% | `WAIT_FOR_VWAP_BREAKOUT` | 908.39 | 856.07 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.347% [1.056, 1.619] | 42.86% |
-| INFY-EQ | 1123.00 | 1121.93 | -0.095% | **NEUTRAL** | 65.8% | `WAIT_FOR_VWAP_BREAKOUT` | 1186.85 | 1080.44 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.852% [1.483, 2.214] | 48.98% |
-| ICICIBANK-EQ | 1635.00 | 1637.53 | +0.155% | **UP** | 67.3% | `BUY_ON_OPEN_OR_HOLD` | 1701.48 | 1585.14 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.323% [0.991, 1.741] | 51.02% |
-| SBIN-EQ | 1075.80 | 1077.06 | +0.117% | **NEUTRAL** | 59.0% | `WAIT_FOR_VWAP_BREAKOUT` | 1120.15 | 1046.23 | `GradientBoostedStumps(n=25, lr=0.07)` | 1.360% [1.134, 1.621] | 28.57% |
+| RELIANCE-EQ | 1238.00 | 1239.02 | +0.082% | **NEUTRAL** | 65.2% | `WAIT_FOR_VWAP_BREAKOUT` | 1288.02 | 1204.65 | `GradientBoostedStumps(n=25, lr=0.07)` | 1.200% [0.766, 1.738] | 46.94% |
+| TCS-EQ | 2493.40 | 2500.78 | +0.296% | **UP** | 67.9% | `BUY_ON_OPEN_OR_HOLD` | 2642.70 | 2381.43 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.702% [1.294, 2.133] | 51.02% |
+| HDFCBANK-EQ | 875.80 | 877.64 | +0.210% | **UP** | 65.5% | `BUY_ON_OPEN_OR_HOLD` | 911.18 | 849.26 | `GradientBoostedStumps(n=60, lr=0.07)` | 1.381% [1.109, 1.680] | 44.90% |
+| INFY-EQ | 1101.30 | 1100.87 | -0.039% | **NEUTRAL** | 65.4% | `WAIT_FOR_VWAP_BREAKOUT` | 1165.02 | 1058.82 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.875% [1.513, 2.237] | 48.98% |
+| ICICIBANK-EQ | 1656.00 | 1658.58 | +0.156% | **UP** | 65.8% | `BUY_ON_OPEN_OR_HOLD` | 1721.76 | 1606.68 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.347% [1.025, 1.748] | 46.94% |
+| SBIN-EQ | 1086.30 | 1086.42 | +0.011% | **NEUTRAL** | 58.1% | `WAIT_FOR_VWAP_BREAKOUT` | 1130.33 | 1056.95 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.371% [1.133, 1.665] | 28.57% |
