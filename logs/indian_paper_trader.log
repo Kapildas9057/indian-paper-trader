@@ -236,3 +236,13 @@
 2026-12-17 09:17:36,869 [INFO] Saved prediction #132 for SBIN-EQ: base=₹1086.30 -> pred=₹1086.42 (+0.011%, NEUTRAL, conf=58.1%, model=GradientBoostedStumps(n=15, lr=0.07))
 2026-12-17 09:17:36,877 [INFO] Evaluated 30 saved predictions against market prices.
 2026-12-17 09:17:36,915 [INFO] Completed 4-Phase COOK cycle + ML Prediction save; wrote logs/latest_report.md & public/live_data.json
+2026-12-17 15:57:41,317 [INFO] Starting 4-Phase COOK cycle | {"market_open": false}
+2026-12-17 15:57:44,541 [INFO] Starting chronological ML training & next-session prediction across 6 scrips.
+2026-12-17 15:57:45,015 [INFO] Saved prediction #133 for RELIANCE-EQ: base=₹1241.00 -> pred=₹1242.04 (+0.084%, NEUTRAL, conf=66.0%, model=GradientBoostedStumps(n=25, lr=0.07))
+2026-12-17 15:57:45,408 [INFO] Saved prediction #134 for TCS-EQ: base=₹2494.00 -> pred=₹2501.38 (+0.296%, UP, conf=67.9%, model=GradientBoostedStumps(n=15, lr=0.07))
+2026-12-17 15:57:46,029 [INFO] Saved prediction #135 for HDFCBANK-EQ: base=₹876.20 -> pred=₹876.93 (+0.083%, NEUTRAL, conf=64.4%, model=GradientBoostedStumps(n=60, lr=0.07))
+2026-12-17 15:57:46,528 [INFO] Saved prediction #136 for INFY-EQ: base=₹1099.80 -> pred=₹1099.36 (-0.040%, NEUTRAL, conf=65.4%, model=GradientBoostedStumps(n=15, lr=0.07))
+2026-12-17 15:57:46,932 [INFO] Saved prediction #137 for ICICIBANK-EQ: base=₹1660.00 -> pred=₹1661.06 (+0.064%, NEUTRAL, conf=65.0%, model=GradientBoostedStumps(n=15, lr=0.07))
+2026-12-17 15:57:47,353 [INFO] Saved prediction #138 for SBIN-EQ: base=₹1085.20 -> pred=₹1085.32 (+0.011%, NEUTRAL, conf=58.1%, model=GradientBoostedStumps(n=15, lr=0.07))
+2026-12-17 15:57:47,364 [INFO] Evaluated 30 saved predictions against market prices.
+2026-12-17 15:57:47,411 [INFO] Completed 4-Phase COOK cycle + ML Prediction save; wrote logs/latest_report.md & public/live_data.json
