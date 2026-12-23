@@ -309,3 +309,14 @@
 2026-12-22 17:24:07,819 [INFO] Saved prediction #174 for SBIN-EQ: base=₹1083.90 -> pred=₹1084.24 (+0.031%, NEUTRAL, conf=64.0%, model=GradientBoostedStumps(n=15, lr=0.07))
 2026-12-22 17:24:07,827 [INFO] Evaluated 30 saved predictions against market prices.
 2026-12-22 17:24:07,873 [INFO] Completed 4-Phase COOK cycle + ML Prediction save; wrote logs/latest_report.md & public/live_data.json
+2026-12-23 09:35:32,698 [INFO] Starting 4-Phase COOK cycle | {"market_open": true}
+2026-12-23 09:35:33,737 [INFO] Paper order result for SBIN-EQ | {"status": "FILLED", "position_id": 13, "symbol": "SBIN-EQ", "token": "3045", "exchange": "NSE", "side": "BUY", "quantity": 8, "raw_ltp": 1085.2, "fill_price": 1085.74, "slippage_pct": 0.05, "brokerage_inr": 20.0, "stop_loss": 1072.18, "take_profit": 1112.33, "projected_gross_profit_inr": 212.72, "remaining_virtual_cash": 71272.81, "opened_at": "2026-12-23T15:05:33+05:30"}
+2026-12-23 09:35:34,547 [INFO] Starting chronological ML training & next-session prediction across 6 scrips.
+2026-12-23 09:35:35,032 [INFO] Saved prediction #175 for RELIANCE-EQ: base=₹1226.30 -> pred=₹1223.23 (-0.250%, DOWN, conf=69.7%, model=RidgeRegression(alpha=40.0))
+2026-12-23 09:35:35,506 [INFO] Saved prediction #176 for TCS-EQ: base=₹2497.50 -> pred=₹2493.98 (-0.141%, NEUTRAL, conf=67.6%, model=GradientBoostedStumps(n=15, lr=0.07))
+2026-12-23 09:35:36,248 [INFO] Saved prediction #177 for HDFCBANK-EQ: base=₹863.00 -> pred=₹861.97 (-0.119%, NEUTRAL, conf=64.8%, model=GradientBoostedStumps(n=60, lr=0.07))
+2026-12-23 09:35:36,838 [INFO] Saved prediction #178 for INFY-EQ: base=₹1102.70 -> pred=₹1101.69 (-0.092%, NEUTRAL, conf=65.0%, model=GradientBoostedStumps(n=15, lr=0.07))
+2026-12-23 09:35:37,318 [INFO] Saved prediction #179 for ICICIBANK-EQ: base=₹1629.00 -> pred=₹1630.69 (+0.104%, NEUTRAL, conf=61.8%, model=GradientBoostedStumps(n=15, lr=0.07))
+2026-12-23 09:35:37,793 [INFO] Saved prediction #180 for SBIN-EQ: base=₹1085.20 -> pred=₹1084.70 (-0.046%, NEUTRAL, conf=64.1%, model=GradientBoostedStumps(n=15, lr=0.07))
+2026-12-23 09:35:37,803 [INFO] Evaluated 30 saved predictions against market prices.
+2026-12-23 09:35:37,861 [INFO] Completed 4-Phase COOK cycle + ML Prediction save; wrote logs/latest_report.md & public/live_data.json
