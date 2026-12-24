@@ -1,25 +1,25 @@
 {
-  "generated_at_ist": "2026-12-24T15:22:38+05:30",
+  "generated_at_ist": "2026-12-24T22:32:35+05:30",
   "data_feed": "NSE Real-Time Market Feed (Angel One SmartAPI / Yahoo Finance .NS)",
   "portfolio": {
     "initial_capital_inr": 100000.0,
     "virtual_cash_inr": 72948.35,
     "invested_inr": 25427.77,
-    "current_returns_value_inr": 25508.5,
-    "total_equity_inr": 98456.85,
-    "profit_or_loss_inr": -1483.15,
-    "unrealized_pnl_inr": 80.73,
+    "current_returns_value_inr": 25458.4,
+    "total_equity_inr": 98406.75,
+    "profit_or_loss_inr": -1533.25,
+    "unrealized_pnl_inr": 30.63,
     "realized_pnl_inr": -1563.88,
-    "net_pnl_after_brokerage_inr": -1983.15,
-    "returns_pct": 0.32,
+    "net_pnl_after_brokerage_inr": -2033.25,
+    "returns_pct": 0.12,
     "brokerage_paid_inr": 500.0,
     "slippage_pct_per_leg": 0.05,
     "expected_target_value_inr": 26050.44,
     "expected_growth_inr": 622.67,
     "expected_growth_pct": 2.45,
-    "ml_next_session_expected_value_inr": 25487.65,
-    "ml_next_session_growth_inr": -20.85,
-    "ml_next_session_growth_pct": -0.08,
+    "ml_next_session_expected_value_inr": 25460.54,
+    "ml_next_session_growth_inr": 2.14,
+    "ml_next_session_growth_pct": 0.01,
     "open_positions_count": 3,
     "closed_trades_count": 11
   },
@@ -33,34 +33,30 @@
       "side": "BUY",
       "quantity": 5,
       "entry_price": 1622.51,
-      "current_ltp": 1631.3,
+      "current_ltp": 1630.0,
       "invested_inr": 8112.55,
-      "current_value_inr": 8156.5,
-      "pnl_inr": 43.95,
-      "pnl_pct": 0.54,
+      "current_value_inr": 8150.0,
+      "pnl_inr": 37.45,
+      "pnl_pct": 0.46,
       "stop_loss": 1602.24,
       "take_profit": 1662.24,
       "target_value_inr": 8311.2,
       "target_upside_inr": 198.65,
       "target_upside_pct": 2.45,
-      "ml_predicted_close": 1633.47,
+      "ml_predicted_close": 1632.36,
       "ml_predicted_return_pct": 0.145,
       "ml_direction": "NEUTRAL",
       "ml_confidence_pct": 65.0,
-      "ml_next_session_change_inr": 10.85,
+      "ml_next_session_change_inr": 11.8,
       "indicators": {
-        "RSI_14": 44.37,
-        "EMA_9": 1631.96,
-        "EMA_21": 1632.86,
-        "VWAP": 1630.59,
-        "ATR_14": 2.12
+        "RSI_14": 42.12,
+        "EMA_9": 1631.2,
+        "EMA_21": 1632.41,
+        "VWAP": 1630.6,
+        "ATR_14": 2.18
       },
       "opened_at": "2026-12-22T15:21:19+05:30",
       "sparkline": [
-        {
-          "time": "24 Dec 13:55",
-          "close": 1633.1
-        },
         {
           "time": "24 Dec 14:00",
           "close": 1633.4
@@ -127,7 +123,11 @@
         },
         {
           "time": "24 Dec 15:20",
-          "close": 1631.3
+          "close": 1629.0
+        },
+        {
+          "time": "24 Dec 15:25",
+          "close": 1630.0
         }
       ]
     },
@@ -140,34 +140,30 @@
       "side": "BUY",
       "quantity": 8,
       "entry_price": 1085.74,
-      "current_ltp": 1093.5,
+      "current_ltp": 1091.8,
       "invested_inr": 8685.92,
-      "current_value_inr": 8748.0,
-      "pnl_inr": 62.08,
-      "pnl_pct": 0.71,
+      "current_value_inr": 8734.4,
+      "pnl_inr": 48.48,
+      "pnl_pct": 0.56,
       "stop_loss": 1072.18,
       "take_profit": 1112.33,
       "target_value_inr": 8898.64,
       "target_upside_inr": 212.72,
       "target_upside_pct": 2.45,
-      "ml_predicted_close": 1093.0,
-      "ml_predicted_return_pct": -0.027,
+      "ml_predicted_close": 1091.48,
+      "ml_predicted_return_pct": -0.029,
       "ml_direction": "NEUTRAL",
-      "ml_confidence_pct": 64.7,
-      "ml_next_session_change_inr": -4.0,
+      "ml_confidence_pct": 64.0,
+      "ml_next_session_change_inr": -2.56,
       "indicators": {
-        "RSI_14": 55.35,
-        "EMA_9": 1093.15,
-        "EMA_21": 1092.76,
-        "VWAP": 1091.25,
-        "ATR_14": 1.45
+        "RSI_14": 46.65,
+        "EMA_9": 1092.8,
+        "EMA_21": 1092.63,
+        "VWAP": 1091.32,
+        "ATR_14": 1.49
       },
       "opened_at": "2026-12-23T15:05:33+05:30",
       "sparkline": [
-        {
-          "time": "24 Dec 13:55",
-          "close": 1090.2
-        },
         {
           "time": "24 Dec 14:00",
           "close": 1091.3
@@ -234,7 +230,11 @@
         },
         {
           "time": "24 Dec 15:20",
-          "close": 1093.5
+          "close": 1093.0
+        },
+        {
+          "time": "24 Dec 15:25",
+          "close": 1091.8
         }
       ]
     },
@@ -247,34 +247,30 @@
       "side": "BUY",
       "quantity": 10,
       "entry_price": 862.93,
-      "current_ltp": 860.4,
+      "current_ltp": 857.4,
       "invested_inr": 8629.3,
-      "current_value_inr": 8604.0,
-      "pnl_inr": -25.3,
-      "pnl_pct": -0.29,
+      "current_value_inr": 8574.0,
+      "pnl_inr": -55.3,
+      "pnl_pct": -0.64,
       "stop_loss": 852.15,
       "take_profit": 884.06,
       "target_value_inr": 8840.6,
       "target_upside_inr": 211.3,
       "target_upside_pct": 2.45,
-      "ml_predicted_close": 857.63,
-      "ml_predicted_return_pct": -0.339,
-      "ml_direction": "DOWN",
-      "ml_confidence_pct": 66.9,
-      "ml_next_session_change_inr": -27.7,
+      "ml_predicted_close": 856.69,
+      "ml_predicted_return_pct": -0.083,
+      "ml_direction": "NEUTRAL",
+      "ml_confidence_pct": 64.5,
+      "ml_next_session_change_inr": -7.1,
       "indicators": {
-        "RSI_14": 50.1,
-        "EMA_9": 860.37,
-        "EMA_21": 860.4,
-        "VWAP": 859.43,
-        "ATR_14": 0.93
+        "RSI_14": 32.61,
+        "EMA_9": 859.74,
+        "EMA_21": 860.12,
+        "VWAP": 859.4,
+        "ATR_14": 1.07
       },
       "opened_at": "2026-12-23T22:31:52+05:30",
       "sparkline": [
-        {
-          "time": "24 Dec 13:55",
-          "close": 860.0
-        },
         {
           "time": "24 Dec 14:00",
           "close": 860.85
@@ -341,19 +337,16 @@
         },
         {
           "time": "24 Dec 15:20",
-          "close": 860.4
+          "close": 860.2
+        },
+        {
+          "time": "24 Dec 15:25",
+          "close": 857.4
         }
       ]
     }
   ],
   "performance_curve": [
-    {
-      "time": "24 Dec 12:25",
-      "holdings_value": 25473.9,
-      "total_equity": 98422.25,
-      "invested": 25427.77,
-      "pnl_inr": 46.13
-    },
     {
       "time": "24 Dec 12:30",
       "holdings_value": 25490.2,
@@ -594,10 +587,17 @@
     },
     {
       "time": "24 Dec 15:20",
-      "holdings_value": 25508.5,
-      "total_equity": 98456.85,
+      "holdings_value": 25491.0,
+      "total_equity": 98439.35,
       "invested": 25427.77,
-      "pnl_inr": 80.73
+      "pnl_inr": 63.23
+    },
+    {
+      "time": "24 Dec 15:25",
+      "holdings_value": 25458.4,
+      "total_equity": 98406.75,
+      "invested": 25427.77,
+      "pnl_inr": 30.63
     }
   ],
   "watchlist": [
@@ -606,21 +606,21 @@
       "short_name": "RELIANCE",
       "yf_ticker": "RELIANCE.NS",
       "token": "2885",
-      "ltp": 1227.1,
-      "timestamp": "2026-12-24T15:20:00+05:30",
+      "ltp": 1227.9,
+      "timestamp": "2026-12-24T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 53.12,
-        "EMA_9": 1227.3,
-        "EMA_21": 1226.76,
-        "VWAP": 1227.72,
-        "ATR_14": 1.34
+        "RSI_14": 58.37,
+        "EMA_9": 1227.49,
+        "EMA_21": 1226.89,
+        "VWAP": 1227.66,
+        "ATR_14": 1.4
       },
       "signal": "HOLD",
       "setup_type": "NONE",
-      "ml_predicted_close": 1224.25,
-      "ml_predicted_return_pct": -0.232,
+      "ml_predicted_close": 1225.27,
+      "ml_predicted_return_pct": -0.214,
       "ml_direction": "DOWN",
-      "ml_confidence_pct": 66.7,
+      "ml_confidence_pct": 66.5,
       "ml_target_session": "2026-12-25",
       "ml_model": "RidgeRegression(alpha=40.0)",
       "test_dir_acc_pct": 46.94
@@ -630,18 +630,18 @@
       "short_name": "TCS",
       "yf_ticker": "TCS.NS",
       "token": "11536",
-      "ltp": 2470.9,
-      "timestamp": "2026-12-24T15:20:00+05:30",
+      "ltp": 2468.2,
+      "timestamp": "2026-12-24T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 48.23,
-        "EMA_9": 2471.95,
-        "EMA_21": 2471.64,
-        "VWAP": 2477.48,
-        "ATR_14": 4.88
+        "RSI_14": 43.78,
+        "EMA_9": 2471.18,
+        "EMA_21": 2471.32,
+        "VWAP": 2476.33,
+        "ATR_14": 5.05
       },
       "signal": "HOLD",
       "setup_type": "NONE",
-      "ml_predicted_close": 2466.25,
+      "ml_predicted_close": 2464.05,
       "ml_predicted_return_pct": -0.168,
       "ml_direction": "DOWN",
       "ml_confidence_pct": 68.6,
@@ -654,21 +654,21 @@
       "short_name": "HDFCBANK",
       "yf_ticker": "HDFCBANK.NS",
       "token": "1333",
-      "ltp": 860.4,
-      "timestamp": "2026-12-24T15:20:00+05:30",
+      "ltp": 857.4,
+      "timestamp": "2026-12-24T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 50.1,
-        "EMA_9": 860.37,
-        "EMA_21": 860.4,
-        "VWAP": 859.43,
-        "ATR_14": 0.93
+        "RSI_14": 32.61,
+        "EMA_9": 859.74,
+        "EMA_21": 860.12,
+        "VWAP": 859.4,
+        "ATR_14": 1.07
       },
       "signal": "HOLD",
       "setup_type": "NONE",
-      "ml_predicted_close": 857.63,
-      "ml_predicted_return_pct": -0.339,
-      "ml_direction": "DOWN",
-      "ml_confidence_pct": 66.9,
+      "ml_predicted_close": 856.69,
+      "ml_predicted_return_pct": -0.083,
+      "ml_direction": "NEUTRAL",
+      "ml_confidence_pct": 64.5,
       "ml_target_session": "2026-12-25",
       "ml_model": "GradientBoostedStumps(n=60, lr=0.07)",
       "test_dir_acc_pct": 44.9
@@ -678,21 +678,21 @@
       "short_name": "INFY",
       "yf_ticker": "INFY.NS",
       "token": "1594",
-      "ltp": 1081.9,
-      "timestamp": "2026-12-24T15:20:00+05:30",
+      "ltp": 1080.0,
+      "timestamp": "2026-12-24T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 36.17,
-        "EMA_9": 1083.14,
-        "EMA_21": 1083.9,
-        "VWAP": 1089.48,
-        "ATR_14": 1.64
+        "RSI_14": 29.94,
+        "EMA_9": 1082.32,
+        "EMA_21": 1083.44,
+        "VWAP": 1088.54,
+        "ATR_14": 1.74
       },
       "signal": "HOLD",
       "setup_type": "NONE",
-      "ml_predicted_close": 1081.41,
-      "ml_predicted_return_pct": -0.045,
+      "ml_predicted_close": 1079.5,
+      "ml_predicted_return_pct": -0.046,
       "ml_direction": "NEUTRAL",
-      "ml_confidence_pct": 65.4,
+      "ml_confidence_pct": 65.5,
       "ml_target_session": "2026-12-25",
       "ml_model": "GradientBoostedStumps(n=15, lr=0.07)",
       "test_dir_acc_pct": 48.98
@@ -702,18 +702,18 @@
       "short_name": "ICICIBANK",
       "yf_ticker": "ICICIBANK.NS",
       "token": "4963",
-      "ltp": 1631.3,
-      "timestamp": "2026-12-24T15:20:00+05:30",
+      "ltp": 1630.0,
+      "timestamp": "2026-12-24T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 44.37,
-        "EMA_9": 1631.96,
-        "EMA_21": 1632.86,
-        "VWAP": 1630.59,
-        "ATR_14": 2.12
+        "RSI_14": 42.12,
+        "EMA_9": 1631.2,
+        "EMA_21": 1632.41,
+        "VWAP": 1630.6,
+        "ATR_14": 2.18
       },
       "signal": "HOLD",
       "setup_type": "NONE",
-      "ml_predicted_close": 1633.47,
+      "ml_predicted_close": 1632.36,
       "ml_predicted_return_pct": 0.145,
       "ml_direction": "NEUTRAL",
       "ml_confidence_pct": 65.0,
@@ -726,24 +726,24 @@
       "short_name": "SBIN",
       "yf_ticker": "SBIN.NS",
       "token": "3045",
-      "ltp": 1093.5,
-      "timestamp": "2026-12-24T15:20:00+05:30",
+      "ltp": 1091.8,
+      "timestamp": "2026-12-24T15:25:00+05:30",
       "indicators": {
-        "RSI_14": 55.35,
-        "EMA_9": 1093.15,
-        "EMA_21": 1092.76,
-        "VWAP": 1091.25,
-        "ATR_14": 1.45
+        "RSI_14": 46.65,
+        "EMA_9": 1092.8,
+        "EMA_21": 1092.63,
+        "VWAP": 1091.32,
+        "ATR_14": 1.49
       },
-      "signal": "HOLD",
-      "setup_type": "NONE",
-      "ml_predicted_close": 1093.0,
-      "ml_predicted_return_pct": -0.027,
+      "signal": "BUY",
+      "setup_type": "MOMENTUM_BUY",
+      "ml_predicted_close": 1091.48,
+      "ml_predicted_return_pct": -0.029,
       "ml_direction": "NEUTRAL",
-      "ml_confidence_pct": 64.7,
+      "ml_confidence_pct": 64.0,
       "ml_target_session": "2026-12-25",
       "ml_model": "GradientBoostedStumps(n=15, lr=0.07)",
-      "test_dir_acc_pct": 46.94
+      "test_dir_acc_pct": 44.9
     }
   ],
   "strategy_config": {
@@ -754,6 +754,6 @@
     "stop_loss_pct": 1.2,
     "take_profit_pct": 2.5,
     "risk_per_trade_pct": 11.0,
-    "updated_at": "2026-12-24T15:22:33+05:30"
+    "updated_at": "2026-12-24T22:32:30+05:30"
   }
 }
