@@ -1,0 +1,748 @@
+{
+  "generated_at": "2026-12-24T15:22:33+05:30",
+  "prediction_date": "2026-12-24",
+  "target_session_date": "2026-12-25",
+  "total_symbols_predicted": 6,
+  "avg_test_directional_accuracy_pct": 47.96,
+  "avg_test_mae_pct": 1.4078,
+  "predictions": [
+    {
+      "symbol": "RELIANCE-EQ",
+      "token": "2885",
+      "exchange": "NSE",
+      "data_source": "yfinance_daily:RELIANCE.NS + yfinance:RELIANCE.NS",
+      "prediction_date": "2026-12-24",
+      "target_session_date": "2026-12-25",
+      "base_close": 1227.1,
+      "predicted_return_pct": -0.232,
+      "predicted_next_close": 1224.25,
+      "predicted_change_inr": -2.85,
+      "predicted_direction": "DOWN",
+      "confidence_pct": 66.7,
+      "recommended_action": "AVOID_LONG_OR_SHORT_INTRADAY",
+      "predicted_stop_loss": 1263.46,
+      "predicted_take_profit": 1178.62,
+      "selected_model": "RidgeRegression(alpha=40.0)",
+      "test_mae_pct": 1.2339,
+      "test_rmse_pct": 2.1214,
+      "test_dir_acc_pct": 46.94,
+      "test_mae_ci95": {
+        "low_pct": 0.8623,
+        "high_pct": 1.8597
+      },
+      "today_features": {
+        "ret_1d": -0.6397,
+        "ret_3d": -0.6799,
+        "ret_5d": -1.3585,
+        "rsi_14": 29.6245,
+        "ema_spread_pct": -2.3187,
+        "price_vs_ema21_pct": -4.0109,
+        "atr_pct": 1.9756,
+        "vol_ratio_10d": 0.7107,
+        "high_low_range_pct": 1.0268,
+        "close_loc_in_range": 0.3254
+      },
+      "data_audit": {
+        "raw_row_count": 247,
+        "usable_row_count": 242,
+        "warmup_rows_removed": 5,
+        "null_frequency_before_handling": {
+          "ret_1d": 1,
+          "ret_3d": 3,
+          "ret_5d": 5,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "null_frequency_after_handling": {
+          "ret_1d": 0,
+          "ret_3d": 0,
+          "ret_5d": 0,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "missing_value_policy": "Removed initial 5 warmup rows for 5-day momentum lag; forward-filled any isolated feature gaps and imputed 0.0 neutral return where needed. Final row has target_next_ret_pct=NaN because it represents today's live bar predicting tomorrow.",
+        "stationarity_audit": {
+          "raw_close_lag1_autocorr": 0.9653,
+          "return_pct_lag1_autocorr": -0.0003,
+          "stationary_target_confirmed": true,
+          "conclusion": "Raw price series is non-stationary (near-unit root autocorr); modeling percentage return target_next_ret_pct stabilizes mean and variance."
+        }
+      },
+      "model_comparison": {
+        "chronological_split": {
+          "train_rows": 144,
+          "val_rows": 48,
+          "test_rows": 49,
+          "train_period": "2026-01-01 to 2026-08-03",
+          "val_period": "2026-08-04 to 2026-10-12",
+          "test_period": "2026-10-13 to 2026-12-23"
+        },
+        "validation_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 1.0251,
+            "rmse_pct": 1.2671,
+            "directional_accuracy_pct": 56.25
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 0.9773,
+            "rmse_pct": 1.2242,
+            "directional_accuracy_pct": 60.42
+          },
+          "GradientBoostedStumps(n=15)": {
+            "mae_pct": 1.0086,
+            "rmse_pct": 1.2762,
+            "directional_accuracy_pct": 54.17
+          }
+        },
+        "test_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 1.0965,
+            "rmse_pct": 2.0595,
+            "directional_accuracy_pct": 44.9
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 1.2339,
+            "rmse_pct": 2.1214,
+            "directional_accuracy_pct": 46.94
+          },
+          "GradientBoostedStumps(n=15)": {
+            "mae_pct": 1.1308,
+            "rmse_pct": 2.0723,
+            "directional_accuracy_pct": 46.94
+          }
+        },
+        "selected_model": "RidgeRegression(alpha=40.0)",
+        "selected_test_mae_ci95": {
+          "low_pct": 0.8623,
+          "high_pct": 1.8597
+        }
+      },
+      "prediction_id": 187
+    },
+    {
+      "symbol": "TCS-EQ",
+      "token": "11536",
+      "exchange": "NSE",
+      "data_source": "yfinance_daily:TCS.NS + yfinance:TCS.NS",
+      "prediction_date": "2026-12-24",
+      "target_session_date": "2026-12-25",
+      "base_close": 2470.4,
+      "predicted_return_pct": -0.168,
+      "predicted_next_close": 2466.25,
+      "predicted_change_inr": -4.15,
+      "predicted_direction": "DOWN",
+      "confidence_pct": 68.6,
+      "recommended_action": "AVOID_LONG_OR_SHORT_INTRADAY",
+      "predicted_stop_loss": 2575.22,
+      "predicted_take_profit": 2330.64,
+      "selected_model": "GradientBoostedStumps(n=15, lr=0.07)",
+      "test_mae_pct": 1.5165,
+      "test_rmse_pct": 1.9592,
+      "test_dir_acc_pct": 55.1,
+      "test_mae_ci95": {
+        "low_pct": 1.1736,
+        "high_pct": 1.8546
+      },
+      "today_features": {
+        "ret_1d": -1.184,
+        "ret_3d": -1.7226,
+        "ret_5d": -0.986,
+        "rsi_14": 43.8366,
+        "ema_spread_pct": -0.4124,
+        "price_vs_ema21_pct": -2.8088,
+        "atr_pct": 2.8288,
+        "vol_ratio_10d": 0.6189,
+        "high_low_range_pct": 2.1333,
+        "close_loc_in_range": 0.2562
+      },
+      "data_audit": {
+        "raw_row_count": 247,
+        "usable_row_count": 242,
+        "warmup_rows_removed": 5,
+        "null_frequency_before_handling": {
+          "ret_1d": 1,
+          "ret_3d": 3,
+          "ret_5d": 5,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "null_frequency_after_handling": {
+          "ret_1d": 0,
+          "ret_3d": 0,
+          "ret_5d": 0,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "missing_value_policy": "Removed initial 5 warmup rows for 5-day momentum lag; forward-filled any isolated feature gaps and imputed 0.0 neutral return where needed. Final row has target_next_ret_pct=NaN because it represents today's live bar predicting tomorrow.",
+        "stationarity_audit": {
+          "raw_close_lag1_autocorr": 0.9849,
+          "return_pct_lag1_autocorr": -0.0365,
+          "stationary_target_confirmed": true,
+          "conclusion": "Raw price series is non-stationary (near-unit root autocorr); modeling percentage return target_next_ret_pct stabilizes mean and variance."
+        }
+      },
+      "model_comparison": {
+        "chronological_split": {
+          "train_rows": 144,
+          "val_rows": 48,
+          "test_rows": 49,
+          "train_period": "2026-01-01 to 2026-08-03",
+          "val_period": "2026-08-04 to 2026-10-12",
+          "test_period": "2026-10-13 to 2026-12-23"
+        },
+        "validation_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 1.4189,
+            "rmse_pct": 1.9614,
+            "directional_accuracy_pct": 64.58
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 1.4757,
+            "rmse_pct": 2.0165,
+            "directional_accuracy_pct": 52.08
+          },
+          "GradientBoostedStumps(n=15)": {
+            "mae_pct": 1.416,
+            "rmse_pct": 1.9434,
+            "directional_accuracy_pct": 62.5
+          }
+        },
+        "test_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 1.5215,
+            "rmse_pct": 1.9755,
+            "directional_accuracy_pct": 51.02
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 1.5588,
+            "rmse_pct": 2.0228,
+            "directional_accuracy_pct": 51.02
+          },
+          "GradientBoostedStumps(n=15)": {
+            "mae_pct": 1.5165,
+            "rmse_pct": 1.9592,
+            "directional_accuracy_pct": 55.1
+          }
+        },
+        "selected_model": "GradientBoostedStumps(n=15, lr=0.07)",
+        "selected_test_mae_ci95": {
+          "low_pct": 1.1736,
+          "high_pct": 1.8546
+        }
+      },
+      "prediction_id": 188
+    },
+    {
+      "symbol": "HDFCBANK-EQ",
+      "token": "1333",
+      "exchange": "NSE",
+      "data_source": "yfinance_daily:HDFCBANK.NS + yfinance:HDFCBANK.NS",
+      "prediction_date": "2026-12-24",
+      "target_session_date": "2026-12-25",
+      "base_close": 860.55,
+      "predicted_return_pct": -0.339,
+      "predicted_next_close": 857.63,
+      "predicted_change_inr": -2.92,
+      "predicted_direction": "DOWN",
+      "confidence_pct": 66.9,
+      "recommended_action": "AVOID_LONG_OR_SHORT_INTRADAY",
+      "predicted_stop_loss": 885.01,
+      "predicted_take_profit": 827.93,
+      "selected_model": "GradientBoostedStumps(n=60, lr=0.07)",
+      "test_mae_pct": 1.2758,
+      "test_rmse_pct": 1.6921,
+      "test_dir_acc_pct": 44.9,
+      "test_mae_ci95": {
+        "low_pct": 1.0244,
+        "high_pct": 1.6514
+      },
+      "today_features": {
+        "ret_1d": -0.5145,
+        "ret_3d": -0.9097,
+        "ret_5d": -1.9316,
+        "rsi_14": 56.7993,
+        "ema_spread_pct": 1.1956,
+        "price_vs_ema21_pct": 0.4341,
+        "atr_pct": 1.8957,
+        "vol_ratio_10d": 0.6648,
+        "high_low_range_pct": 1.2783,
+        "close_loc_in_range": 0.5955
+      },
+      "data_audit": {
+        "raw_row_count": 247,
+        "usable_row_count": 242,
+        "warmup_rows_removed": 5,
+        "null_frequency_before_handling": {
+          "ret_1d": 1,
+          "ret_3d": 3,
+          "ret_5d": 5,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "null_frequency_after_handling": {
+          "ret_1d": 0,
+          "ret_3d": 0,
+          "ret_5d": 0,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "missing_value_policy": "Removed initial 5 warmup rows for 5-day momentum lag; forward-filled any isolated feature gaps and imputed 0.0 neutral return where needed. Final row has target_next_ret_pct=NaN because it represents today's live bar predicting tomorrow.",
+        "stationarity_audit": {
+          "raw_close_lag1_autocorr": 0.9866,
+          "return_pct_lag1_autocorr": 0.0052,
+          "stationary_target_confirmed": true,
+          "conclusion": "Raw price series is non-stationary (near-unit root autocorr); modeling percentage return target_next_ret_pct stabilizes mean and variance."
+        }
+      },
+      "model_comparison": {
+        "chronological_split": {
+          "train_rows": 144,
+          "val_rows": 48,
+          "test_rows": 49,
+          "train_period": "2026-01-01 to 2026-08-03",
+          "val_period": "2026-08-04 to 2026-10-12",
+          "test_period": "2026-10-13 to 2026-12-23"
+        },
+        "validation_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 0.9651,
+            "rmse_pct": 1.2041,
+            "directional_accuracy_pct": 52.08
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 1.0093,
+            "rmse_pct": 1.2139,
+            "directional_accuracy_pct": 54.17
+          },
+          "GradientBoostedStumps(n=60)": {
+            "mae_pct": 0.9571,
+            "rmse_pct": 1.1972,
+            "directional_accuracy_pct": 54.17
+          }
+        },
+        "test_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 1.2091,
+            "rmse_pct": 1.6141,
+            "directional_accuracy_pct": 46.94
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 1.2924,
+            "rmse_pct": 1.7292,
+            "directional_accuracy_pct": 48.98
+          },
+          "GradientBoostedStumps(n=60)": {
+            "mae_pct": 1.2758,
+            "rmse_pct": 1.6921,
+            "directional_accuracy_pct": 44.9
+          }
+        },
+        "selected_model": "GradientBoostedStumps(n=60, lr=0.07)",
+        "selected_test_mae_ci95": {
+          "low_pct": 1.0244,
+          "high_pct": 1.6514
+        }
+      },
+      "prediction_id": 189
+    },
+    {
+      "symbol": "INFY-EQ",
+      "token": "1594",
+      "exchange": "NSE",
+      "data_source": "yfinance_daily:INFY.NS + yfinance:INFY.NS",
+      "prediction_date": "2026-12-24",
+      "target_session_date": "2026-12-25",
+      "base_close": 1081.9,
+      "predicted_return_pct": -0.045,
+      "predicted_next_close": 1081.41,
+      "predicted_change_inr": -0.49,
+      "predicted_direction": "NEUTRAL",
+      "confidence_pct": 65.4,
+      "recommended_action": "WAIT_FOR_VWAP_BREAKOUT",
+      "predicted_stop_loss": 1042.46,
+      "predicted_take_profit": 1141.07,
+      "selected_model": "GradientBoostedStumps(n=15, lr=0.07)",
+      "test_mae_pct": 1.7784,
+      "test_rmse_pct": 2.1769,
+      "test_dir_acc_pct": 48.98,
+      "test_mae_ci95": {
+        "low_pct": 1.4706,
+        "high_pct": 2.1285
+      },
+      "today_features": {
+        "ret_1d": -2.179,
+        "ret_3d": -2.9686,
+        "ret_5d": -1.2144,
+        "rsi_14": 38.335,
+        "ema_spread_pct": -1.7524,
+        "price_vs_ema21_pct": -5.1504,
+        "atr_pct": 3.0379,
+        "vol_ratio_10d": 0.5968,
+        "high_low_range_pct": 2.8191,
+        "close_loc_in_range": 0.0951
+      },
+      "data_audit": {
+        "raw_row_count": 247,
+        "usable_row_count": 242,
+        "warmup_rows_removed": 5,
+        "null_frequency_before_handling": {
+          "ret_1d": 1,
+          "ret_3d": 3,
+          "ret_5d": 5,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "null_frequency_after_handling": {
+          "ret_1d": 0,
+          "ret_3d": 0,
+          "ret_5d": 0,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "missing_value_policy": "Removed initial 5 warmup rows for 5-day momentum lag; forward-filled any isolated feature gaps and imputed 0.0 neutral return where needed. Final row has target_next_ret_pct=NaN because it represents today's live bar predicting tomorrow.",
+        "stationarity_audit": {
+          "raw_close_lag1_autocorr": 0.9875,
+          "return_pct_lag1_autocorr": 0.0231,
+          "stationary_target_confirmed": true,
+          "conclusion": "Raw price series is non-stationary (near-unit root autocorr); modeling percentage return target_next_ret_pct stabilizes mean and variance."
+        }
+      },
+      "model_comparison": {
+        "chronological_split": {
+          "train_rows": 144,
+          "val_rows": 48,
+          "test_rows": 49,
+          "train_period": "2026-01-01 to 2026-08-03",
+          "val_period": "2026-08-04 to 2026-10-12",
+          "test_period": "2026-10-13 to 2026-12-23"
+        },
+        "validation_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 1.323,
+            "rmse_pct": 1.7629,
+            "directional_accuracy_pct": 60.42
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 1.3794,
+            "rmse_pct": 1.8134,
+            "directional_accuracy_pct": 56.25
+          },
+          "GradientBoostedStumps(n=15)": {
+            "mae_pct": 1.3491,
+            "rmse_pct": 1.7724,
+            "directional_accuracy_pct": 60.42
+          }
+        },
+        "test_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 1.8057,
+            "rmse_pct": 2.1758,
+            "directional_accuracy_pct": 48.98
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 1.8379,
+            "rmse_pct": 2.2337,
+            "directional_accuracy_pct": 51.02
+          },
+          "GradientBoostedStumps(n=15)": {
+            "mae_pct": 1.7784,
+            "rmse_pct": 2.1769,
+            "directional_accuracy_pct": 48.98
+          }
+        },
+        "selected_model": "GradientBoostedStumps(n=15, lr=0.07)",
+        "selected_test_mae_ci95": {
+          "low_pct": 1.4706,
+          "high_pct": 2.1285
+        }
+      },
+      "prediction_id": 190
+    },
+    {
+      "symbol": "ICICIBANK-EQ",
+      "token": "4963",
+      "exchange": "NSE",
+      "data_source": "yfinance_daily:ICICIBANK.NS + yfinance:ICICIBANK.NS",
+      "prediction_date": "2026-12-24",
+      "target_session_date": "2026-12-25",
+      "base_close": 1631.1,
+      "predicted_return_pct": 0.145,
+      "predicted_next_close": 1633.47,
+      "predicted_change_inr": 2.37,
+      "predicted_direction": "NEUTRAL",
+      "confidence_pct": 65.0,
+      "recommended_action": "WAIT_FOR_VWAP_BREAKOUT",
+      "predicted_stop_loss": 1594.72,
+      "predicted_take_profit": 1685.68,
+      "selected_model": "GradientBoostedStumps(n=15, lr=0.07)",
+      "test_mae_pct": 1.3147,
+      "test_rmse_pct": 1.8791,
+      "test_dir_acc_pct": 44.9,
+      "test_mae_ci95": {
+        "low_pct": 1.007,
+        "high_pct": 1.7773
+      },
+      "today_features": {
+        "ret_1d": -0.0613,
+        "ret_3d": 0.4125,
+        "ret_5d": -1.7114,
+        "rsi_14": 53.0337,
+        "ema_spread_pct": 0.4955,
+        "price_vs_ema21_pct": 0.0724,
+        "atr_pct": 1.8586,
+        "vol_ratio_10d": 0.8164,
+        "high_low_range_pct": 1.03,
+        "close_loc_in_range": 0.5119
+      },
+      "data_audit": {
+        "raw_row_count": 247,
+        "usable_row_count": 242,
+        "warmup_rows_removed": 5,
+        "null_frequency_before_handling": {
+          "ret_1d": 1,
+          "ret_3d": 3,
+          "ret_5d": 5,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "null_frequency_after_handling": {
+          "ret_1d": 0,
+          "ret_3d": 0,
+          "ret_5d": 0,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "missing_value_policy": "Removed initial 5 warmup rows for 5-day momentum lag; forward-filled any isolated feature gaps and imputed 0.0 neutral return where needed. Final row has target_next_ret_pct=NaN because it represents today's live bar predicting tomorrow.",
+        "stationarity_audit": {
+          "raw_close_lag1_autocorr": 0.9847,
+          "return_pct_lag1_autocorr": -0.038,
+          "stationary_target_confirmed": true,
+          "conclusion": "Raw price series is non-stationary (near-unit root autocorr); modeling percentage return target_next_ret_pct stabilizes mean and variance."
+        }
+      },
+      "model_comparison": {
+        "chronological_split": {
+          "train_rows": 144,
+          "val_rows": 48,
+          "test_rows": 49,
+          "train_period": "2026-01-01 to 2026-08-03",
+          "val_period": "2026-08-04 to 2026-10-12",
+          "test_period": "2026-10-13 to 2026-12-23"
+        },
+        "validation_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 0.8541,
+            "rmse_pct": 1.0598,
+            "directional_accuracy_pct": 43.75
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 0.9012,
+            "rmse_pct": 1.1353,
+            "directional_accuracy_pct": 41.67
+          },
+          "GradientBoostedStumps(n=15)": {
+            "mae_pct": 0.8721,
+            "rmse_pct": 1.0882,
+            "directional_accuracy_pct": 33.33
+          }
+        },
+        "test_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 1.2921,
+            "rmse_pct": 1.8494,
+            "directional_accuracy_pct": 53.06
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 1.3252,
+            "rmse_pct": 1.8876,
+            "directional_accuracy_pct": 40.82
+          },
+          "GradientBoostedStumps(n=15)": {
+            "mae_pct": 1.3147,
+            "rmse_pct": 1.8791,
+            "directional_accuracy_pct": 44.9
+          }
+        },
+        "selected_model": "GradientBoostedStumps(n=15, lr=0.07)",
+        "selected_test_mae_ci95": {
+          "low_pct": 1.007,
+          "high_pct": 1.7773
+        }
+      },
+      "prediction_id": 191
+    },
+    {
+      "symbol": "SBIN-EQ",
+      "token": "3045",
+      "exchange": "NSE",
+      "data_source": "yfinance_daily:SBIN.NS + yfinance:SBIN.NS",
+      "prediction_date": "2026-12-24",
+      "target_session_date": "2026-12-25",
+      "base_close": 1093.3,
+      "predicted_return_pct": -0.027,
+      "predicted_next_close": 1093.0,
+      "predicted_change_inr": -0.3,
+      "predicted_direction": "NEUTRAL",
+      "confidence_pct": 64.7,
+      "recommended_action": "WAIT_FOR_VWAP_BREAKOUT",
+      "predicted_stop_loss": 1064.55,
+      "predicted_take_profit": 1136.43,
+      "selected_model": "GradientBoostedStumps(n=15, lr=0.07)",
+      "test_mae_pct": 1.3276,
+      "test_rmse_pct": 1.6508,
+      "test_dir_acc_pct": 46.94,
+      "test_mae_ci95": {
+        "low_pct": 1.0564,
+        "high_pct": 1.6336
+      },
+      "today_features": {
+        "ret_1d": 0.1374,
+        "ret_3d": 0.9511,
+        "ret_5d": 0.9697,
+        "rsi_14": 48.7411,
+        "ema_spread_pct": -0.3517,
+        "price_vs_ema21_pct": -0.798,
+        "atr_pct": 2.1912,
+        "vol_ratio_10d": 0.5629,
+        "high_low_range_pct": 0.9787,
+        "close_loc_in_range": 0.7477
+      },
+      "data_audit": {
+        "raw_row_count": 247,
+        "usable_row_count": 242,
+        "warmup_rows_removed": 5,
+        "null_frequency_before_handling": {
+          "ret_1d": 1,
+          "ret_3d": 3,
+          "ret_5d": 5,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "null_frequency_after_handling": {
+          "ret_1d": 0,
+          "ret_3d": 0,
+          "ret_5d": 0,
+          "rsi_14": 0,
+          "ema_spread_pct": 0,
+          "price_vs_ema21_pct": 0,
+          "atr_pct": 0,
+          "vol_ratio_10d": 0,
+          "high_low_range_pct": 0,
+          "close_loc_in_range": 0
+        },
+        "missing_value_policy": "Removed initial 5 warmup rows for 5-day momentum lag; forward-filled any isolated feature gaps and imputed 0.0 neutral return where needed. Final row has target_next_ret_pct=NaN because it represents today's live bar predicting tomorrow.",
+        "stationarity_audit": {
+          "raw_close_lag1_autocorr": 0.9639,
+          "return_pct_lag1_autocorr": -0.0822,
+          "stationary_target_confirmed": true,
+          "conclusion": "Raw price series is non-stationary (near-unit root autocorr); modeling percentage return target_next_ret_pct stabilizes mean and variance."
+        }
+      },
+      "model_comparison": {
+        "chronological_split": {
+          "train_rows": 144,
+          "val_rows": 48,
+          "test_rows": 49,
+          "train_period": "2026-01-01 to 2026-08-03",
+          "val_period": "2026-08-04 to 2026-10-12",
+          "test_period": "2026-10-13 to 2026-12-23"
+        },
+        "validation_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 1.0044,
+            "rmse_pct": 1.2619,
+            "directional_accuracy_pct": 45.83
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 1.049,
+            "rmse_pct": 1.3045,
+            "directional_accuracy_pct": 43.75
+          },
+          "GradientBoostedStumps(n=15)": {
+            "mae_pct": 1.0195,
+            "rmse_pct": 1.2728,
+            "directional_accuracy_pct": 50.0
+          }
+        },
+        "test_metrics": {
+          "NaiveDriftBaseline": {
+            "mae_pct": 1.2922,
+            "rmse_pct": 1.6059,
+            "directional_accuracy_pct": 61.22
+          },
+          "RidgeRegression(alpha=40.0)": {
+            "mae_pct": 1.3532,
+            "rmse_pct": 1.6615,
+            "directional_accuracy_pct": 38.78
+          },
+          "GradientBoostedStumps(n=15)": {
+            "mae_pct": 1.3276,
+            "rmse_pct": 1.6508,
+            "directional_accuracy_pct": 46.94
+          }
+        },
+        "selected_model": "GradientBoostedStumps(n=15, lr=0.07)",
+        "selected_test_mae_ci95": {
+          "low_pct": 1.0564,
+          "high_pct": 1.6336
+        }
+      },
+      "prediction_id": 192
+    }
+  ]
+}
