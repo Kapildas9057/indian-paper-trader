@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-24T22:32:35+05:30",
+  "generated_at_ist": "2026-12-25T15:24:35+05:30",
   "data_feed": "NSE Real-Time Market Feed (Angel One SmartAPI / Yahoo Finance .NS)",
   "portfolio": {
     "initial_capital_inr": 100000.0,
@@ -617,11 +617,11 @@
       },
       "signal": "HOLD",
       "setup_type": "NONE",
-      "ml_predicted_close": 1225.27,
-      "ml_predicted_return_pct": -0.214,
+      "ml_predicted_close": 1225.17,
+      "ml_predicted_return_pct": -0.222,
       "ml_direction": "DOWN",
-      "ml_confidence_pct": 66.5,
-      "ml_target_session": "2026-12-25",
+      "ml_confidence_pct": 66.6,
+      "ml_target_session": "2026-12-28",
       "ml_model": "RidgeRegression(alpha=40.0)",
       "test_dir_acc_pct": 46.94
     },
@@ -645,7 +645,7 @@
       "ml_predicted_return_pct": -0.168,
       "ml_direction": "DOWN",
       "ml_confidence_pct": 68.6,
-      "ml_target_session": "2026-12-25",
+      "ml_target_session": "2026-12-28",
       "ml_model": "GradientBoostedStumps(n=15, lr=0.07)",
       "test_dir_acc_pct": 55.1
     },
@@ -669,7 +669,7 @@
       "ml_predicted_return_pct": -0.083,
       "ml_direction": "NEUTRAL",
       "ml_confidence_pct": 64.5,
-      "ml_target_session": "2026-12-25",
+      "ml_target_session": "2026-12-28",
       "ml_model": "GradientBoostedStumps(n=60, lr=0.07)",
       "test_dir_acc_pct": 44.9
     },
@@ -693,7 +693,7 @@
       "ml_predicted_return_pct": -0.046,
       "ml_direction": "NEUTRAL",
       "ml_confidence_pct": 65.5,
-      "ml_target_session": "2026-12-25",
+      "ml_target_session": "2026-12-28",
       "ml_model": "GradientBoostedStumps(n=15, lr=0.07)",
       "test_dir_acc_pct": 48.98
     },
@@ -717,7 +717,7 @@
       "ml_predicted_return_pct": 0.145,
       "ml_direction": "NEUTRAL",
       "ml_confidence_pct": 65.0,
-      "ml_target_session": "2026-12-25",
+      "ml_target_session": "2026-12-28",
       "ml_model": "GradientBoostedStumps(n=15, lr=0.07)",
       "test_dir_acc_pct": 44.9
     },
@@ -741,7 +741,7 @@
       "ml_predicted_return_pct": -0.029,
       "ml_direction": "NEUTRAL",
       "ml_confidence_pct": 64.0,
-      "ml_target_session": "2026-12-25",
+      "ml_target_session": "2026-12-28",
       "ml_model": "GradientBoostedStumps(n=15, lr=0.07)",
       "test_dir_acc_pct": 44.9
     }
@@ -754,6 +754,6 @@
     "stop_loss_pct": 1.2,
     "take_profit_pct": 2.5,
     "risk_per_trade_pct": 11.0,
-    "updated_at": "2026-12-24T22:32:30+05:30"
+    "updated_at": "2026-12-25T15:24:31+05:30"
   }
 }

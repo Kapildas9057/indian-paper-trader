@@ -1,6 +1,6 @@
 # IndianPaperTrader — Autonomous Cycle & ML Prediction Dashboard
-- **Run Timestamp (IST):** `2026-12-24T22:32:28+05:30`
-- **NSE Live Market Hours:** `CLOSED (Off-Hours Fallback & 15-Day Replay Active)`
+- **Run Timestamp (IST):** `2026-12-25T15:24:30+05:30`
+- **NSE Live Market Hours:** `OPEN`
 
 ## 1. Portfolio Ledger
 - **Virtual Cash:** `₹72,948.35`
@@ -40,19 +40,19 @@
 
 ## 4. Self-Improvement Reflection & `strategy_config.json` Diff
 - **Trailing Trades Reviewed:** `10`
-- **Updated At:** `2026-12-24T22:32:30+05:30`
+- **Updated At:** `2026-12-25T15:24:31+05:30`
 | Parameter | Previous | Updated |
 |---|---:|---:|
 | *(no parameter changes)* | - | - |
 
-## 5. Today's ML Predictions for Next Session (`2026-12-25`)
-- **Saved Snapshot:** `/home/runner/work/indian-paper-trader/indian-paper-trader/predictions/predictions_2026-12-24.json`
+## 5. Today's ML Predictions for Next Session (`2026-12-28`)
+- **Saved Snapshot:** `/home/runner/work/indian-paper-trader/indian-paper-trader/predictions/predictions_2026-12-25.json`
 - **Average Out-of-Sample Test Directional Accuracy:** `47.62%`
 - **Average Out-of-Sample Test MAE:** `1.4102%`
 
 | Symbol | Today Close (₹) | Predicted Next Close (₹) | Pred Return % | Direction | Conf % | Action | Target (₹) | Stop-Loss (₹) | Winning Model | Test MAE % (95% CI) | Test Dir Acc % |
 |---|---:|---:|---:|---|---:|---|---:|---:|---|---:|---:|
-| RELIANCE-EQ | 1227.90 | 1225.27 | -0.214% | **DOWN** | 66.5% | `AVOID_LONG_OR_SHORT_INTRADAY` | 1179.42 | 1264.26 | `RidgeRegression(alpha=40.0)` | 1.233% [0.860, 1.858] | 46.94% |
+| RELIANCE-EQ | 1227.90 | 1225.17 | -0.222% | **DOWN** | 66.6% | `AVOID_LONG_OR_SHORT_INTRADAY` | 1179.42 | 1264.26 | `RidgeRegression(alpha=40.0)` | 1.233% [0.860, 1.858] | 46.94% |
 | TCS-EQ | 2468.20 | 2464.05 | -0.168% | **DOWN** | 68.6% | `AVOID_LONG_OR_SHORT_INTRADAY` | 2328.44 | 2573.02 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.518% [1.175, 1.858] | 55.10% |
 | HDFCBANK-EQ | 857.40 | 856.69 | -0.083% | **NEUTRAL** | 64.5% | `WAIT_FOR_VWAP_BREAKOUT` | 886.76 | 837.83 | `GradientBoostedStumps(n=60, lr=0.07)` | 1.283% [1.035, 1.651] | 44.90% |
 | INFY-EQ | 1080.00 | 1079.50 | -0.046% | **NEUTRAL** | 65.5% | `WAIT_FOR_VWAP_BREAKOUT` | 1139.17 | 1040.56 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.782% [1.476, 2.135] | 48.98% |

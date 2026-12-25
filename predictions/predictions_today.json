@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T22:32:30+05:30",
-  "prediction_date": "2026-12-24",
-  "target_session_date": "2026-12-25",
+  "generated_at": "2026-12-25T15:24:31+05:30",
+  "prediction_date": "2026-12-25",
+  "target_session_date": "2026-12-28",
   "total_symbols_predicted": 6,
   "avg_test_directional_accuracy_pct": 47.62,
   "avg_test_mae_pct": 1.4102,
@@ -11,14 +11,14 @@
       "token": "2885",
       "exchange": "NSE",
       "data_source": "yfinance_daily:RELIANCE.NS + yfinance:RELIANCE.NS",
-      "prediction_date": "2026-12-24",
-      "target_session_date": "2026-12-25",
+      "prediction_date": "2026-12-25",
+      "target_session_date": "2026-12-28",
       "base_close": 1227.9,
-      "predicted_return_pct": -0.214,
-      "predicted_next_close": 1225.27,
-      "predicted_change_inr": -2.63,
+      "predicted_return_pct": -0.222,
+      "predicted_next_close": 1225.17,
+      "predicted_change_inr": -2.73,
       "predicted_direction": "DOWN",
-      "confidence_pct": 66.5,
+      "confidence_pct": 66.6,
       "recommended_action": "AVOID_LONG_OR_SHORT_INTRADAY",
       "predicted_stop_loss": 1264.26,
       "predicted_take_profit": 1179.42,
@@ -38,7 +38,7 @@
         "ema_spread_pct": -2.31,
         "price_vs_ema21_pct": -3.9538,
         "atr_pct": 1.9743,
-        "vol_ratio_10d": 0.781,
+        "vol_ratio_10d": 0.7612,
         "high_low_range_pct": 1.0261,
         "close_loc_in_range": 0.3889
       },
@@ -127,15 +127,15 @@
           "high_pct": 1.8578
         }
       },
-      "prediction_id": 193
+      "prediction_id": 199
     },
     {
       "symbol": "TCS-EQ",
       "token": "11536",
       "exchange": "NSE",
       "data_source": "yfinance_daily:TCS.NS + yfinance:TCS.NS",
-      "prediction_date": "2026-12-24",
-      "target_session_date": "2026-12-25",
+      "prediction_date": "2026-12-25",
+      "target_session_date": "2026-12-28",
       "base_close": 2468.2,
       "predicted_return_pct": -0.168,
       "predicted_next_close": 2464.05,
@@ -161,7 +161,7 @@
         "ema_spread_pct": -0.4225,
         "price_vs_ema21_pct": -2.8877,
         "atr_pct": 2.8314,
-        "vol_ratio_10d": 0.6926,
+        "vol_ratio_10d": 0.6741,
         "high_low_range_pct": 2.1352,
         "close_loc_in_range": 0.2144
       },
@@ -250,15 +250,15 @@
           "high_pct": 1.8582
         }
       },
-      "prediction_id": 194
+      "prediction_id": 200
     },
     {
       "symbol": "HDFCBANK-EQ",
       "token": "1333",
       "exchange": "NSE",
       "data_source": "yfinance_daily:HDFCBANK.NS + yfinance:HDFCBANK.NS",
-      "prediction_date": "2026-12-24",
-      "target_session_date": "2026-12-25",
+      "prediction_date": "2026-12-25",
+      "target_session_date": "2026-12-28",
       "base_close": 857.4,
       "predicted_return_pct": -0.083,
       "predicted_next_close": 856.69,
@@ -284,7 +284,7 @@
         "ema_spread_pct": 1.1599,
         "price_vs_ema21_pct": 0.0999,
         "atr_pct": 1.9027,
-        "vol_ratio_10d": 0.7356,
+        "vol_ratio_10d": 0.7148,
         "high_low_range_pct": 1.2829,
         "close_loc_in_range": 0.3091
       },
@@ -373,15 +373,15 @@
           "high_pct": 1.6514
         }
       },
-      "prediction_id": 195
+      "prediction_id": 201
     },
     {
       "symbol": "INFY-EQ",
       "token": "1594",
       "exchange": "NSE",
       "data_source": "yfinance_daily:INFY.NS + yfinance:INFY.NS",
-      "prediction_date": "2026-12-24",
-      "target_session_date": "2026-12-25",
+      "prediction_date": "2026-12-25",
+      "target_session_date": "2026-12-28",
       "base_close": 1080.0,
       "predicted_return_pct": -0.046,
       "predicted_next_close": 1079.5,
@@ -407,7 +407,7 @@
         "ema_spread_pct": -1.7747,
         "price_vs_ema21_pct": -5.3027,
         "atr_pct": 3.0433,
-        "vol_ratio_10d": 0.6586,
+        "vol_ratio_10d": 0.6415,
         "high_low_range_pct": 2.8241,
         "close_loc_in_range": 0.0328
       },
@@ -496,15 +496,15 @@
           "high_pct": 2.1355
         }
       },
-      "prediction_id": 196
+      "prediction_id": 202
     },
     {
       "symbol": "ICICIBANK-EQ",
       "token": "4963",
       "exchange": "NSE",
       "data_source": "yfinance_daily:ICICIBANK.NS + yfinance:ICICIBANK.NS",
-      "prediction_date": "2026-12-24",
-      "target_session_date": "2026-12-25",
+      "prediction_date": "2026-12-25",
+      "target_session_date": "2026-12-28",
       "base_close": 1630.0,
       "predicted_return_pct": 0.145,
       "predicted_next_close": 1632.36,
@@ -530,7 +530,7 @@
         "ema_spread_pct": 0.4885,
         "price_vs_ema21_pct": 0.0111,
         "atr_pct": 1.8598,
-        "vol_ratio_10d": 0.8765,
+        "vol_ratio_10d": 0.8586,
         "high_low_range_pct": 1.0307,
         "close_loc_in_range": 0.4464
       },
@@ -619,15 +619,15 @@
           "high_pct": 1.7773
         }
       },
-      "prediction_id": 197
+      "prediction_id": 203
     },
     {
       "symbol": "SBIN-EQ",
       "token": "3045",
       "exchange": "NSE",
       "data_source": "yfinance_daily:SBIN.NS + yfinance:SBIN.NS",
-      "prediction_date": "2026-12-24",
-      "target_session_date": "2026-12-25",
+      "prediction_date": "2026-12-25",
+      "target_session_date": "2026-12-28",
       "base_close": 1091.8,
       "predicted_return_pct": -0.029,
       "predicted_next_close": 1091.48,
@@ -653,7 +653,7 @@
         "ema_spread_pct": -0.3671,
         "price_vs_ema21_pct": -0.9219,
         "atr_pct": 2.1942,
-        "vol_ratio_10d": 0.6184,
+        "vol_ratio_10d": 0.6064,
         "high_low_range_pct": 0.98,
         "close_loc_in_range": 0.6075
       },
@@ -742,7 +742,7 @@
           "high_pct": 1.6358
         }
       },
-      "prediction_id": 198
+      "prediction_id": 204
     }
   ]
 }
