@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:42:39+05:30",
+  "generated_at": "2026-12-31T23:30:30+05:30",
   "prediction_date": "2026-12-31",
   "target_session_date": "2027-01-01",
   "total_symbols_predicted": 6,
@@ -127,7 +127,7 @@
           "high_pct": 1.6232
         }
       },
-      "prediction_id": 241
+      "prediction_id": 247
     },
     {
       "symbol": "TCS-EQ",
@@ -250,7 +250,7 @@
           "high_pct": 1.7298
         }
       },
-      "prediction_id": 242
+      "prediction_id": 248
     },
     {
       "symbol": "HDFCBANK-EQ",
@@ -373,7 +373,7 @@
           "high_pct": 1.5786
         }
       },
-      "prediction_id": 243
+      "prediction_id": 249
     },
     {
       "symbol": "INFY-EQ",
@@ -496,7 +496,7 @@
           "high_pct": 1.8979
         }
       },
-      "prediction_id": 244
+      "prediction_id": 250
     },
     {
       "symbol": "ICICIBANK-EQ",
@@ -619,7 +619,7 @@
           "high_pct": 1.5951
         }
       },
-      "prediction_id": 245
+      "prediction_id": 251
     },
     {
       "symbol": "SBIN-EQ",
@@ -742,7 +742,7 @@
           "high_pct": 1.6548
         }
       },
-      "prediction_id": 246
+      "prediction_id": 252
     }
   ]
 }
