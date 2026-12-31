@@ -1,30 +1,30 @@
 # IndianPaperTrader — Autonomous Cycle & ML Prediction Dashboard
-- **Run Timestamp (IST):** `2026-12-30T23:23:12+05:30`
+- **Run Timestamp (IST):** `2026-12-31T15:42:38+05:30`
 - **NSE Live Market Hours:** `CLOSED (Off-Hours Fallback & 15-Day Replay Active)`
 
 ## 1. Portfolio Ledger
 - **Virtual Cash:** `₹81,414.15`
 - **Realized P&L:** `₹-1,747.38`
-- **Unrealized P&L:** `₹-10.17`
+- **Unrealized P&L:** `₹-18.67`
 - **Total Brokerage Paid:** `₹520.00`
-- **Total Equity:** `₹98,202.45`
+- **Total Equity:** `₹98,193.95`
 - **Total Closed Trades:** `12`
 - **Open Positions:** `2`
 
 | Symbol | Side | Qty | Entry (₹) | Current LTP (₹) | Stop-Loss (₹) | Take-Profit (₹) | Unrealized P&L (₹) |
 |---|---|---:|---:|---:|---:|---:|---:|
-| ICICIBANK-EQ | BUY | 5 | 1622.51 | 1635.90 | 1602.24 | 1662.24 | 66.95 |
-| SBIN-EQ | BUY | 8 | 1085.74 | 1076.10 | 1072.18 | 1112.33 | -77.12 |
+| ICICIBANK-EQ | BUY | 5 | 1622.51 | 1627.00 | 1602.24 | 1662.24 | 22.45 |
+| SBIN-EQ | BUY | 8 | 1085.74 | 1080.60 | 1072.18 | 1112.33 | -41.12 |
 
 ## 2. Watchlist Technical Matrix
 | Symbol | Token | LTP (₹) | RSI_14 | EMA_9 | EMA_21 | VWAP (₹) | ATR_14 | Signal / Setup | Source |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| RELIANCE-EQ | 2885 | 1224.90 | 72.55 | 1214.29 | 1211.91 | 1218.45 | 3.75 | HOLD (NONE) | yfinance:RELIANCE.NS |
-| TCS-EQ | 11536 | 2509.10 | 67.24 | 2504.59 | 2501.99 | 2497.26 | 3.52 | HOLD (NONE) | yfinance:TCS.NS |
-| HDFCBANK-EQ | 1333 | 835.75 | 53.81 | 833.96 | 834.58 | 840.06 | 1.25 | HOLD (NONE) | yfinance:HDFCBANK.NS |
-| INFY-EQ | 1594 | 1088.00 | 58.44 | 1086.07 | 1086.05 | 1088.33 | 1.59 | HOLD (NONE) | yfinance:INFY.NS |
-| ICICIBANK-EQ | 4963 | 1635.90 | 57.51 | 1633.22 | 1633.22 | 1640.12 | 2.44 | HOLD (NONE) | yfinance:ICICIBANK.NS |
-| SBIN-EQ | 3045 | 1076.10 | 46.98 | 1075.91 | 1076.35 | 1079.63 | 1.61 | HOLD (NONE) | yfinance:SBIN.NS |
+| RELIANCE-EQ | 2885 | 1226.00 | 64.25 | 1224.21 | 1222.62 | 1221.54 | 2.13 | HOLD (NONE) | yfinance:RELIANCE.NS |
+| TCS-EQ | 11536 | 2514.70 | 70.81 | 2510.62 | 2508.14 | 2501.85 | 3.11 | HOLD (NONE) | yfinance:TCS.NS |
+| HDFCBANK-EQ | 1333 | 846.25 | 61.10 | 845.51 | 844.81 | 842.57 | 1.30 | HOLD (NONE) | yfinance:HDFCBANK.NS |
+| INFY-EQ | 1594 | 1086.80 | 58.35 | 1086.02 | 1085.15 | 1086.12 | 1.68 | HOLD (NONE) | yfinance:INFY.NS |
+| ICICIBANK-EQ | 4963 | 1627.00 | 56.52 | 1624.74 | 1623.80 | 1624.72 | 3.34 | HOLD (NONE) | yfinance:ICICIBANK.NS |
+| SBIN-EQ | 3045 | 1080.60 | 57.65 | 1080.24 | 1079.36 | 1076.36 | 1.90 | HOLD (NONE) | yfinance:SBIN.NS |
 
 ## 3. Paper Order Execution & 15-Day Intraday Replay Metrics
 - **Paper Orders Placed:** None (zero qualifying setups or already open).
@@ -32,28 +32,28 @@
 ### 15-Day Intraday Replay Benchmark
 | Symbol | Days | Bars | Trades | Win Rate % | Gross P&L (₹) | Brokerage (₹) | Net P&L (₹) | Max Drawdown % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| RELIANCE-EQ | 15 | 1125 | 10 | 0.00% | -362.08 | 400.00 | -762.08 | 0.77% |
-| TCS-EQ | 15 | 1125 | 10 | 30.00% | -179.12 | 400.00 | -579.12 | 0.73% |
-| HDFCBANK-EQ | 15 | 1125 | 11 | 36.36% | 501.36 | 440.00 | 61.36 | 0.22% |
-| INFY-EQ | 15 | 1125 | 10 | 30.00% | -275.52 | 400.00 | -675.52 | 0.92% |
+| RELIANCE-EQ | 15 | 1125 | 10 | 10.00% | -183.28 | 400.00 | -583.28 | 0.65% |
+| TCS-EQ | 15 | 1125 | 10 | 30.00% | -75.92 | 400.00 | -475.92 | 0.73% |
+| HDFCBANK-EQ | 15 | 1125 | 11 | 36.36% | 513.76 | 440.00 | 73.76 | 0.22% |
+| INFY-EQ | 15 | 1125 | 9 | 22.22% | -472.00 | 360.00 | -832.00 | 0.92% |
 
 ## 4. Self-Improvement Reflection & `strategy_config.json` Diff
 - **Trailing Trades Reviewed:** `10`
-- **Updated At:** `2026-12-30T23:23:15+05:30`
+- **Updated At:** `2026-12-31T15:42:39+05:30`
 | Parameter | Previous | Updated |
 |---|---:|---:|
 | *(no parameter changes)* | - | - |
 
-## 5. Today's ML Predictions for Next Session (`2026-12-31`)
-- **Saved Snapshot:** `/home/runner/work/indian-paper-trader/indian-paper-trader/predictions/predictions_2026-12-30.json`
+## 5. Today's ML Predictions for Next Session (`2027-01-01`)
+- **Saved Snapshot:** `/home/runner/work/indian-paper-trader/indian-paper-trader/predictions/predictions_2026-12-31.json`
 - **Average Out-of-Sample Test Directional Accuracy:** `51.70%`
-- **Average Out-of-Sample Test MAE:** `1.3227%`
+- **Average Out-of-Sample Test MAE:** `1.3403%`
 
 | Symbol | Today Close (₹) | Predicted Next Close (₹) | Pred Return % | Direction | Conf % | Action | Target (₹) | Stop-Loss (₹) | Winning Model | Test MAE % (95% CI) | Test Dir Acc % |
 |---|---:|---:|---:|---|---:|---|---:|---:|---|---:|---:|
-| RELIANCE-EQ | 1224.90 | 1228.49 | +0.293% | **UP** | 69.9% | `BUY_ON_OPEN_OR_HOLD` | 1272.72 | 1189.04 | `GradientBoostedStumps(n=40, lr=0.07)` | 1.063% [0.667, 1.606] | 53.06% |
-| TCS-EQ | 2509.10 | 2503.66 | -0.217% | **DOWN** | 71.3% | `AVOID_LONG_OR_SHORT_INTRADAY` | 2373.58 | 2610.74 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.366% [1.100, 1.730] | 61.22% |
-| HDFCBANK-EQ | 835.75 | 836.25 | +0.060% | **NEUTRAL** | 63.6% | `WAIT_FOR_VWAP_BREAKOUT` | 865.70 | 815.78 | `GradientBoostedStumps(n=60, lr=0.07)` | 1.286% [1.015, 1.594] | 42.86% |
-| INFY-EQ | 1088.00 | 1087.52 | -0.044% | **NEUTRAL** | 66.9% | `WAIT_FOR_VWAP_BREAKOUT` | 1141.86 | 1052.10 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.629% [1.306, 1.968] | 53.06% |
-| ICICIBANK-EQ | 1635.90 | 1638.45 | +0.156% | **UP** | 68.1% | `BUY_ON_OPEN_OR_HOLD` | 1697.88 | 1589.42 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.208% [0.841, 1.609] | 53.06% |
-| SBIN-EQ | 1076.10 | 1077.33 | +0.114% | **NEUTRAL** | 65.4% | `WAIT_FOR_VWAP_BREAKOUT` | 1118.33 | 1047.95 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.383% [1.135, 1.662] | 46.94% |
+| RELIANCE-EQ | 1226.00 | 1222.15 | -0.314% | **DOWN** | 71.3% | `AVOID_LONG_OR_SHORT_INTRADAY` | 1179.06 | 1261.20 | `RidgeRegression(alpha=40.0)` | 1.131% [0.756, 1.623] | 57.14% |
+| TCS-EQ | 2514.70 | 2508.79 | -0.235% | **DOWN** | 72.1% | `AVOID_LONG_OR_SHORT_INTRADAY` | 2376.36 | 2618.45 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.422% [1.127, 1.730] | 63.27% |
+| HDFCBANK-EQ | 846.25 | 845.18 | -0.127% | **NEUTRAL** | 65.6% | `WAIT_FOR_VWAP_BREAKOUT` | 876.24 | 826.26 | `GradientBoostedStumps(n=60, lr=0.07)` | 1.286% [0.998, 1.579] | 46.94% |
+| INFY-EQ | 1086.80 | 1085.56 | -0.114% | **NEUTRAL** | 67.4% | `WAIT_FOR_VWAP_BREAKOUT` | 1138.96 | 1052.02 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.586% [1.266, 1.898] | 53.06% |
+| ICICIBANK-EQ | 1627.00 | 1627.28 | +0.017% | **NEUTRAL** | 62.5% | `WAIT_FOR_VWAP_BREAKOUT` | 1682.53 | 1589.98 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.232% [0.906, 1.595] | 40.82% |
+| SBIN-EQ | 1080.60 | 1079.35 | -0.116% | **NEUTRAL** | 66.1% | `WAIT_FOR_VWAP_BREAKOUT` | 1121.68 | 1053.22 | `GradientBoostedStumps(n=15, lr=0.07)` | 1.385% [1.131, 1.655] | 48.98% |
